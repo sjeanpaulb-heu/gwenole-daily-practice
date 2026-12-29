@@ -165,623 +165,2688 @@ footer{border-top:1px solid var(--line);padding:16px 0 28px;font-size:.84rem;col
    To update the profile: edit DATA.profile. To log a change: add a line in DATA.version.changes.
    Rule: every sentence comes from Gwénolé's goals, his recorded mistakes, his cahier or the four real recordings.
    ===================================================================================== */
-var DATA = {
-  storageKey: "fb_gwenole_daily_v2",
-  email: "stephen.b.lecercledeslangues@gmail.com",
-  voice: { lang: "en-GB", slow: 0.75, normal: 1 },
-  profile: {
-    name: "Gwénolé",
-    level: "A2+",
-    goal: "Work offshore on an oil and gas platform. You need safety-rule English, and you need to get by with a multinational crew.",
-    goalFr: "Travailler offshore sur une plateforme pétrolière et gazière. Tu as besoin de l'anglais des règles de sécurité, et de te débrouiller avec une équipe internationale.",
-    targetISO: "2027-02-10",
-    targetLabel: "10 Feb 2027",
-    weak: "Speaking. You translate from French.",
-    plan: "Sentence building, present simple and pronunciation first.",
-    note: "No limit on study time between classes."
+var DATA ={
+ "storageKey": "fb_gwenole_daily_v2",
+ "email": "stephen.b.lecercledeslangues@gmail.com",
+ "voice": {
+  "lang": "en-GB",
+  "slow": 0.75,
+  "normal": 1
+ },
+ "profile": {
+  "name": "Gwénolé",
+  "level": "A2+",
+  "goal": "Work offshore on an oil and gas platform. You need safety-rule English, and you need to get by with a multinational crew.",
+  "goalFr": "Travailler offshore sur une plateforme pétrolière et gazière. Tu as besoin de l'anglais des règles de sécurité, et de te débrouiller avec une équipe internationale.",
+  "targetISO": "2027-02-10",
+  "targetLabel": "10 Feb 2027",
+  "weak": "Speaking. You translate from French.",
+  "plan": "Sentence building, present simple and pronunciation first.",
+  "note": "No limit on study time between classes."
+ },
+ "method": {
+  "title": "How we work in class",
+  "lines": [
+   "Camera off: to train your ear, like on the phone.",
+   "Camera on: for pronunciation. We see the mouth.",
+   "1 hour = 10 to 15 minutes of free conversation, about 30 minutes of lesson, about 15 minutes of review.",
+   "This page: essential phrases, listening, shadowing, personalised practice, adaptation."
+  ]
+ },
+ "adapt": {
+  "repeatHard": 3,
+  "repeatErrors": 6,
+  "fixedStreak": 3,
+  "lines": [
+   "After each step you choose easy, right or hard. The page also counts your errors in listening, dictation, word pairs and My mistakes.",
+   "3 hard steps or more, or 6 errors or more: you repeat the same day next time.",
+   "1 or 2 hard steps, or one error in My mistakes: you move up, with an extra drill on the mistakes you missed. No hard step and no mistake error: you move up."
+  ],
+  "linesFr": [
+   "Après chaque étape, tu choisis easy, right ou hard. La page compte aussi tes erreurs (écoute, dictée, paires de mots, My mistakes).",
+   "3 étapes hard ou plus, ou 6 erreurs ou plus : tu refais le même jour la prochaine fois.",
+   "1 ou 2 étapes hard, ou une erreur dans My mistakes : tu passes au jour suivant, avec un exercice en plus sur les erreurs ratées. Aucune étape hard et aucune erreur : tu passes au jour suivant."
+  ]
+ },
+ "recordingNote": "Play the whole recording on the British Council page. There are no time codes: find the lines in the transcript on that page.",
+ "recordings": {
+  "series": {
+   "title": "Chatting about a series",
+   "level": "B1",
+   "url": "https://learnenglish.britishcouncil.org/free-resources/listening/b1/chatting-about-series",
+   "about": "Two friends talk about the last episode of their series. You used this recording in your cahier of 2 December.",
+   "lines": "Line 1 is the first time a person speaks."
   },
-  method: {
-    title: "How we work in class",
-    lines: [
-      "Camera off: to train your ear, like on the phone.",
-      "Camera on: for pronunciation. We see the mouth.",
-      "1 hour = 10 to 15 minutes of free conversation, about 30 minutes of lesson, about 15 minutes of review.",
-      "This page: essential phrases, listening, shadowing, personalised practice, adaptation."
+  "briefing": {
+   "title": "A morning briefing",
+   "level": "A2",
+   "url": "https://learnenglish.britishcouncil.org/free-resources/listening/a2/morning-briefing",
+   "about": "One person gives a quick briefing to the whole team.",
+   "lines": "This recording is one speaker: we count paragraphs and sentences."
+  },
+  "meeting": {
+   "title": "Changing a meeting time",
+   "level": "A2",
+   "url": "https://learnenglish.britishcouncil.org/free-resources/listening/a2/changing-meeting-time",
+   "about": "Lucy asks Anna to move a meeting.",
+   "lines": "Line 1 is the first time a person speaks."
+  },
+  "message": {
+   "title": "Leaving a message",
+   "level": "A2",
+   "url": "https://learnenglish.britishcouncil.org/free-resources/listening/a2/leaving-message",
+   "about": "Peter calls an office and leaves a message with Jane.",
+   "lines": "Line 1 is the first time a person speaks."
+  }
+ },
+ "steps": [
+  {
+   "key": "phrases",
+   "name": "Essential phrases",
+   "mins": 3,
+   "en": "Step 1, 3 minutes: press Listen. Say each phrase aloud two times. Then say it one more time without looking.",
+   "fr": "Étape 1, 3 minutes : appuie sur Listen. Dis chaque phrase à voix haute deux fois. Puis redis-la une fois sans regarder."
+  },
+  {
+   "key": "listening",
+   "name": "Listening",
+   "mins": 5,
+   "en": "Step 2, 5 minutes: open the real recording and do the three tasks. Say each answer aloud before you click.",
+   "fr": "Étape 2, 5 minutes : ouvre le vrai enregistrement et fais les trois consignes. Dis chaque réponse à voix haute avant de cliquer."
+  },
+  {
+   "key": "shadowing",
+   "name": "Shadowing",
+   "mins": 3,
+   "en": "Step 3, 3 minutes: play the same recording again. Speak at the same time as the speaker, on the lines below. Do it three times.",
+   "fr": "Étape 3, 3 minutes : relance le même enregistrement. Parle en même temps que la personne, sur les lignes indiquées. Fais-le trois fois. Ici, voix humaine uniquement."
+  },
+  {
+   "key": "dictation",
+   "name": "Dictation",
+   "mins": 3,
+   "en": "Step 4, 3 minutes: press Play, write the sentence you hear, then press Check. Three sentences.",
+   "fr": "Étape 4, 3 minutes : appuie sur Play, écris la phrase que tu entends, puis appuie sur Check. Trois phrases. La voix est synthétique : c'est celle de ton appareil."
+  },
+  {
+   "key": "pairs",
+   "name": "Word pairs",
+   "mins": 2,
+   "en": "Step 5, 2 minutes: choose the partner of each word. Then say the two words aloud.",
+   "fr": "Étape 5, 2 minutes : choisis le partenaire de chaque mot. Le signe = veut dire même sens. La flèche veut dire même famille. Puis dis les deux mots à voix haute."
+  },
+  {
+   "key": "mistakes",
+   "name": "My mistakes",
+   "mins": 2,
+   "en": "Step 6, 2 minutes: these are your real mistakes from class. Say the correct sentence aloud, then choose.",
+   "fr": "Étape 6, 2 minutes : ce sont tes vraies erreurs relevées en cours. Dis la phrase correcte à voix haute, puis choisis."
+  },
+  {
+   "key": "speaking",
+   "name": "Speaking task",
+   "mins": 2,
+   "en": "Step 7, 2 minutes: record yourself on your phone. Do not read. Then listen to yourself and tick the self-check.",
+   "fr": "Étape 7, 2 minutes : enregistre-toi avec ton téléphone. Ne lis pas. Puis écoute-toi et coche l'auto-évaluation."
+  }
+ ],
+ "listeningTasks": [
+  "Play the recording one time. Do not read the transcript.",
+  "Answer the 3 questions.",
+  "Echo: play it again. Pause after each line below and repeat the line two times."
+ ],
+ "listeningTasksFr": [
+  "Écoute l'enregistrement une fois. Ne lis pas la transcription.",
+  "Réponds aux 3 questions.",
+  "Echo : relance l'enregistrement. Mets sur pause après chaque ligne ci-dessous et répète la ligne deux fois."
+ ],
+ "mistakes": [
+  {
+   "id": "m1",
+   "wrong": "at the morning",
+   "right": "in the morning",
+   "fr": "En anglais : in the morning, in the afternoon, in the evening. Pour l'heure : at six.",
+   "fix": {
+    "q": "I work at the morning.",
+    "accept": [
+     "I work in the morning"
     ]
+   }
   },
-  adapt: { repeatHard: 3, repeatErrors: 6, fixedStreak: 3,
-    lines: [
-      "After each step you choose easy, right or hard. The page also counts your errors in listening, dictation, word pairs and My mistakes.",
-      "3 hard steps or more, or 6 errors or more: you repeat the same day next time.",
-      "1 or 2 hard steps, or one error in My mistakes: you move up, with an extra drill on the mistakes you missed. No hard step and no mistake error: you move up."
-    ],
-    linesFr: [
-      "Après chaque étape, tu choisis easy, right ou hard. La page compte aussi tes erreurs (écoute, dictée, paires de mots, My mistakes).",
-      "3 étapes hard ou plus, ou 6 erreurs ou plus : tu refais le même jour la prochaine fois.",
-      "1 ou 2 étapes hard, ou une erreur dans My mistakes : tu passes au jour suivant, avec un exercice en plus sur les erreurs ratées. Aucune étape hard et aucune erreur : tu passes au jour suivant."
+  {
+   "id": "m2",
+   "wrong": "I have much enjoy",
+   "right": "I really enjoyed it",
+   "fr": "J'ai beaucoup aimé = I really enjoyed it. Pas de have. Really se place avant le verbe.",
+   "fix": {
+    "q": "I have much enjoy.",
+    "accept": [
+     "I really enjoyed it",
+     "I really enjoyed",
+     "I really enjoyed that"
     ]
+   }
   },
-  recordingNote: "Play the whole recording on the British Council page. There are no time codes: find the lines in the transcript on that page.",
-  recordings: {
-    series: { title: "Chatting about a series", level: "B1", url: "https://learnenglish.britishcouncil.org/free-resources/listening/b1/chatting-about-series", about: "Two friends talk about the last episode of their series. You used this recording in your cahier of 2 December.", lines: "Line 1 is the first time a person speaks." },
-    briefing: { title: "A morning briefing", level: "A2", url: "https://learnenglish.britishcouncil.org/free-resources/listening/a2/morning-briefing", about: "One person gives a quick briefing to the whole team.", lines: "This recording is one speaker: we count paragraphs and sentences." },
-    meeting: { title: "Changing a meeting time", level: "A2", url: "https://learnenglish.britishcouncil.org/free-resources/listening/a2/changing-meeting-time", about: "Lucy asks Anna to move a meeting.", lines: "Line 1 is the first time a person speaks." },
-    message: { title: "Leaving a message", level: "A2", url: "https://learnenglish.britishcouncil.org/free-resources/listening/a2/leaving-message", about: "Peter calls an office and leaves a message with Jane.", lines: "Line 1 is the first time a person speaks." }
+  {
+   "id": "m3",
+   "wrong": "good (after a verb)",
+   "right": "well",
+   "fr": "Good est un adjectif : a good team. Well est un adverbe, après le verbe : the team works well.",
+   "fix": {
+    "q": "He speaks English good.",
+    "accept": [
+     "He speaks English well",
+     "He speaks English very well"
+    ]
+   }
   },
-  steps: [
-    { key: "phrases", name: "Essential phrases", mins: 3, en: "Step 1, 3 minutes: press Listen. Say each phrase aloud two times. Then say it one more time without looking.", fr: "Étape 1, 3 minutes : appuie sur Listen. Dis chaque phrase à voix haute deux fois. Puis redis-la une fois sans regarder." },
-    { key: "listening", name: "Listening", mins: 5, en: "Step 2, 5 minutes: open the real recording and do the three tasks. Say each answer aloud before you click.", fr: "Étape 2, 5 minutes : ouvre le vrai enregistrement et fais les trois consignes. Dis chaque réponse à voix haute avant de cliquer." },
-    { key: "shadowing", name: "Shadowing", mins: 3, en: "Step 3, 3 minutes: play the same recording again. Speak at the same time as the speaker, on the lines below. Do it three times.", fr: "Étape 3, 3 minutes : relance le même enregistrement. Parle en même temps que la personne, sur les lignes indiquées. Fais-le trois fois. Ici, voix humaine uniquement." },
-    { key: "dictation", name: "Dictation", mins: 3, en: "Step 4, 3 minutes: press Play, write the sentence you hear, then press Check. Three sentences.", fr: "Étape 4, 3 minutes : appuie sur Play, écris la phrase que tu entends, puis appuie sur Check. Trois phrases. La voix est synthétique : c'est celle de ton appareil." },
-    { key: "pairs", name: "Word pairs", mins: 2, en: "Step 5, 2 minutes: choose the partner of each word. Then say the two words aloud.", fr: "Étape 5, 2 minutes : choisis le partenaire de chaque mot. Le signe = veut dire même sens. La flèche veut dire même famille. Puis dis les deux mots à voix haute." },
-    { key: "mistakes", name: "My mistakes", mins: 2, en: "Step 6, 2 minutes: these are your real mistakes from class. Say the correct sentence aloud, then choose.", fr: "Étape 6, 2 minutes : ce sont tes vraies erreurs relevées en cours. Dis la phrase correcte à voix haute, puis choisis." },
-    { key: "speaking", name: "Speaking task", mins: 2, en: "Step 7, 2 minutes: record yourself on your phone. Do not read. Then listen to yourself and tick the self-check.", fr: "Étape 7, 2 minutes : enregistre-toi avec ton téléphone. Ne lis pas. Puis écoute-toi et coche l'auto-évaluation." }
-  ],
-  listeningTasks: [
-    "Play the recording one time. Do not read the transcript.",
-    "Answer the 3 questions.",
-    "Echo: play it again. Pause after each line below and repeat the line two times."
-  ],
-  listeningTasksFr: [
-    "Écoute l'enregistrement une fois. Ne lis pas la transcription.",
-    "Réponds aux 3 questions.",
-    "Echo : relance l'enregistrement. Mets sur pause après chaque ligne ci-dessous et répète la ligne deux fois."
-  ],
-  mistakes: [
-    { id: "m1", wrong: "at the morning", right: "in the morning", fr: "En anglais : in the morning, in the afternoon, in the evening. Pour l'heure : at six.", fix: { q: "I work at the morning.", accept: ["I work in the morning"] } },
-    { id: "m2", wrong: "I have much enjoy", right: "I really enjoyed it", fr: "J'ai beaucoup aimé = I really enjoyed it. Pas de have. Really se place avant le verbe.", fix: { q: "I have much enjoy.", accept: ["I really enjoyed it", "I really enjoyed", "I really enjoyed that"] } },
-    { id: "m3", wrong: "good (after a verb)", right: "well", fr: "Good est un adjectif : a good team. Well est un adverbe, après le verbe : the team works well.", fix: { q: "He speaks English good.", accept: ["He speaks English well", "He speaks English very well"] } },
-    { id: "m4", wrong: "he is off (machine)", right: "it is down / it is off", fr: "Une machine = it. He et she, c'est seulement pour une personne. En panne = it is down. Éteint = it is off.", fix: { q: "The pump? He is off.", accept: ["The pump it is off", "It is off", "The pump it is down", "It is down"] } },
-    { id: "m5", wrong: "a meeting / the meeting", right: "a = one of many, the = the one we know", fr: "A meeting = une réunion, on ne sait pas laquelle. The meeting = la réunion que nous connaissons tous les deux.", fix: { q: "We have a meeting at six. A meeting is on deck. (Write the second sentence again.)", accept: ["The meeting is on deck", "We have a meeting at six the meeting is on deck"] } },
-    { id: "m6", wrong: "With who did you went?", right: "Who did you go with?", fr: "En anglais, with reste à la fin de la question. Après did : le verbe de base (go, pas went).", fix: { q: "With who did you went?", accept: ["Who did you go with"] } },
-    { id: "m7", wrong: "I have nostalgic", right: "I feel nostalgic", fr: "Nostalgic est un adjectif : I feel + adjectif. Pas I have.", fix: { q: "I have nostalgic.", accept: ["I feel nostalgic"] } }
-  ],
-  days: [
+  {
+   "id": "m4",
+   "wrong": "he is off (machine)",
+   "right": "it is down / it is off",
+   "fr": "Une machine = it. He et she, c'est seulement pour une personne. En panne = it is down. Éteint = it is off.",
+   "fix": {
+    "q": "The pump? He is off.",
+    "accept": [
+     "The pump it is off",
+     "It is off",
+     "The pump it is down",
+     "It is down"
+    ]
+   }
+  },
+  {
+   "id": "m5",
+   "wrong": "a meeting / the meeting",
+   "right": "a = one of many, the = the one we know",
+   "fr": "A meeting = une réunion, on ne sait pas laquelle. The meeting = la réunion que nous connaissons tous les deux.",
+   "fix": {
+    "q": "We have a meeting at six. A meeting is on deck. (Write the second sentence again.)",
+    "accept": [
+     "The meeting is on deck",
+     "We have a meeting at six the meeting is on deck"
+    ]
+   }
+  },
+  {
+   "id": "m6",
+   "wrong": "With who did you went?",
+   "right": "Who did you go with?",
+   "fr": "En anglais, with reste à la fin de la question. Après did : le verbe de base (go, pas went).",
+   "fix": {
+    "q": "With who did you went?",
+    "accept": [
+     "Who did you go with"
+    ]
+   }
+  },
+  {
+   "id": "m7",
+   "wrong": "I have nostalgic",
+   "right": "I feel nostalgic",
+   "fr": "Nostalgic est un adjectif : I feel + adjectif. Pas I have.",
+   "fix": {
+    "q": "I have nostalgic.",
+    "accept": [
+     "I feel nostalgic"
+    ]
+   }
+  },
+  {
+   "id": "m8",
+   "wrong": "a updated invite",
+   "right": "an updated invite",
+   "fr": "Devant une voyelle, a devient an : an updated invite, an hour, an email. Le mot s ecrit updated, avec un seul d avant -ed.",
+   "fix": {
+    "q": "Send me a updated invite.",
+    "accept": [
+     "Send me an updated invite."
+    ]
+   }
+  },
+  {
+   "id": "m9",
+   "wrong": "It begin at 6",
+   "right": "It begins at six",
+   "fr": "He, she, it : le verbe prend un -s. It begins at six. It starts at nine. It ends at half past seven.",
+   "fix": {
+    "q": "It begin at 6.",
+    "accept": [
+     "It begins at six."
+    ]
+   }
+  },
+  {
+   "id": "m10",
+   "wrong": "every one / foot ball",
+   "right": "everyone / football",
+   "fr": "everyone et football s ecrivent en un seul mot. De meme : something, everything, nobody.",
+   "fix": {
+    "q": "Every one is going to the foot ball match.",
+    "accept": [
+     "Everyone is going to the football match."
+    ]
+   }
+  },
+  {
+   "id": "m11",
+   "wrong": "my fly",
+   "right": "my flight",
+   "fr": "Un vol en avion : a flight. My flight is at six. Fly est le verbe : to fly.",
+   "fix": {
+    "q": "I need this information to take my fly.",
+    "accept": [
+     "I need this information for my flight."
+    ]
+   }
+  },
+  {
+   "id": "m12",
+   "wrong": "Yesterday I check the pump.",
+   "right": "Yesterday I checked the pump.",
+   "fr": "Le meme verbe, trois temps : every day I check (present), yesterday I checked (passe), tomorrow I will check (futur).",
+   "fix": {
+    "q": "Yesterday I check the pump.",
+    "accept": [
+     "Yesterday I checked the pump."
+    ]
+   }
+  }
+ ],
+ "days": [
+  {
+   "n": 1,
+   "title": "Hello, I am Gwénolé",
+   "theme": "Talking with the crew",
+   "why": "Your weak point is speaking, and you translate from French. So Day 1 gives you six ready sentences about you, in the present simple. The recording is the one you already know from your cahier of 2 December: your ear is ready, so all your energy goes into your mouth.",
+   "phrases": [
     {
-      n: 1, title: "Hello, I am Gwénolé", theme: "Talking with the crew",
-      why: "Your weak point is speaking, and you translate from French. So Day 1 gives you six ready sentences about you, in the present simple. The recording is the one you already know from your cahier of 2 December: your ear is ready, so all your energy goes into your mouth.",
-      phrases: [
-        { en: "Hello, I am Gwénolé. I am new on this platform.", fr: "Bonjour, je suis Gwénolé. Je suis nouveau sur cette plateforme." },
-        { en: "I come from France. I speak French and some English.", fr: "Je viens de France. Je parle français et un peu anglais." },
-        { en: "I work in the morning this week.", fr: "Je travaille le matin cette semaine." },
-        { en: "Can you speak slowly, please?", fr: "Tu peux parler lentement, s'il te plaît ?" },
-        { en: "Sorry, I do not understand. Can you say that again?", fr: "Désolé, je ne comprends pas. Tu peux répéter ?" },
-        { en: "Where is the muster point, please?", fr: "Où est le point de rassemblement, s'il te plaît ?" }
-      ],
-      listening: { rec: "series", focus: "You know this recording. Today, listen to lines 1 to 4.",
-        q: [
-          { q: "What do the two friends talk about?", a: "The last episode of their series.", x: ["A film at the cinema.", "A book."], fr: "De quoi parlent les deux amis ?" },
-          { q: "Did the woman watch the final episode?", a: "Yes, of course.", x: ["No, she missed it.", "She watched only half."], fr: "La femme a-t-elle regardé le dernier épisode ?" },
-          { q: "What did the man love in the final scene?", a: "The dragon and the special effects.", x: ["The music.", "The actors' clothes."], fr: "Qu'est-ce que l'homme a adoré dans la scène finale ?" }
-        ],
-        echo: [
-          { ref: "Line 1", t: "So, did you see the final episode last night?" },
-          { ref: "Line 2, second part", t: "As if I would miss that!" },
-          { ref: "Line 4", t: "It was by far the best episode, definitely." }
-        ] },
-      shadow: { rec: "series", ref: "Lines 1 to 4", from: "So, did you see" },
-      dictation: ["I am new on this platform.", "I work in the morning.", "Can you say that again, please?"],
-      pairs: [
-        { a: "crew", b: "team", t: "=", x: ["tool", "time"], fr: "crew = team : l'équipe" },
-        { a: "safe", b: "safety", t: "→", x: ["save", "soft"], fr: "safe (sûr) → safety (la sécurité)" },
-        { a: "begin", b: "start", t: "=", x: ["stop", "stay"], fr: "begin = start : commencer" },
-        { a: "speak", b: "talk", t: "=", x: ["take", "walk"], fr: "speak = talk : parler" },
-        { a: "work", b: "worker", t: "→", x: ["word", "walker"], fr: "work (travailler) → worker (un travailleur)" }
-      ],
-      mistakes: [
-        { m: "m1", q: "I work ___ the morning.", a: "in", x: ["at", "on"] },
-        { m: "m2", q: "The weekend in Lyon? ___", a: "I really enjoyed it.", x: ["I have much enjoy.", "I much enjoyed."] },
-        { m: "m3", q: "I do not speak English very ___ .", a: "well", x: ["good", "nice"] },
-        { m: "m7", q: "I think about Lyon and I ___ nostalgic.", a: "feel", x: ["have", "do"] }
-      ],
-      speaking: { prompt: "Record 1 minute. Introduce yourself to a new crew mate: your name, your country, your languages, your shift. Do not read.", fr: "Enregistre 1 minute. Présente-toi à un nouveau collègue : ton prénom, ton pays, tes langues, ton poste. Ne lis pas.",
-        model: "Hello, I am Gwénolé. I come from France. I speak French and some English. I am new on this platform. I work in the morning this week. Can you speak slowly, please?",
-        checks: ["I spoke for 45 seconds or more without French.", "I said: in the morning.", "I used short sentences: subject + verb."] },
-      hw: "Homework: go back to Step 1 and say the 6 phrases aloud two times without looking. 3 minutes.",
-      hwFr: "Pour la maison : reviens à l'étape 1 et dis les 6 phrases à voix haute deux fois sans regarder. 3 minutes."
+     "en": "Hello, I am Gwénolé. I am new on this platform.",
+     "fr": "Bonjour, je suis Gwénolé. Je suis nouveau sur cette plateforme."
     },
     {
-      n: 2, title: "PPE: what I wear, what he wears", theme: "Safety rules",
-      why: "Safety-rule English is your first goal, and Stephen's plan says present simple first. PPE rules are present simple sentences: I wear, he wears, we wear. The briefing is a real A2 recording: it shows how one person gives information to a whole team, like at the start of a shift.",
-      phrases: [
-        { en: "PPE means personal protective equipment.", fr: "PPE veut dire équipement de protection individuelle (EPI en français)." },
-        { en: "I wear a hard hat and safety boots on deck.", fr: "Je porte un casque et des chaussures de sécurité sur le pont." },
-        { en: "He wears safety glasses and gloves.", fr: "Il porte des lunettes de sécurité et des gants." },
-        { en: "We wear ear protection near the machines.", fr: "Nous portons des protections auditives près des machines." },
-        { en: "Do I need gloves for this job?", fr: "J'ai besoin de gants pour ce travail ?" },
-        { en: "Where do I get my PPE?", fr: "Où est-ce que je récupère mon EPI ?" }
-      ],
-      listening: { rec: "briefing", focus: "First time with this recording. Listen for the general idea.",
-        q: [
-          { q: "Who speaks in this recording?", a: "One person, to the whole team.", x: ["Two friends.", "A customer on the phone."], fr: "Qui parle dans cet enregistrement ?" },
-          { q: "James Watson is...", a: "leaving at the end of this week.", x: ["starting next month.", "on holiday."], fr: "James Watson..." },
-          { q: "What is the last question of the briefing?", a: "Are there any questions?", x: ["Where is the car park?", "Who is James Watson?"], fr: "Quelle est la dernière question du briefing ?" }
-        ],
-        echo: [
-          { ref: "Paragraph 1, sentence 1", t: "Hi, everyone." },
-          { ref: "Paragraph 1, sentence 2", t: "I know you're all busy so I'll keep this briefing quick." },
-          { ref: "Last paragraph, last sentence", t: "Are there any questions?" }
-        ] },
-      shadow: { rec: "briefing", ref: "Paragraph 1, sentences 1 and 2", from: "Hi, everyone." },
-      dictation: ["I wear a hard hat on deck.", "He wears safety glasses.", "Do I need gloves for this job?"],
-      pairs: [
-        { a: "protect", b: "protection", t: "→", x: ["project", "protest"], fr: "protect (protéger) → protection (la protection)" },
-        { a: "person", b: "personal", t: "→", x: ["prison", "present"], fr: "person (une personne) → personal (personnel, individuel)" },
-        { a: "equipment", b: "gear", t: "=", x: ["deck", "rule"], fr: "equipment = gear : l'équipement, le matériel" },
-        { a: "hard hat", b: "helmet", t: "=", x: ["hammer", "handrail"], fr: "hard hat = helmet : le casque" },
-        { a: "job", b: "task", t: "=", x: ["shift", "break"], fr: "job = task : le travail à faire, la tâche" }
-      ],
-      mistakes: [
-        { m: "m3", q: "The new gloves protect my hands ___ .", a: "well", x: ["good", "nice"] },
-        { m: "m1", q: "The briefing is at seven ___ the morning.", a: "in", x: ["at", "on"] },
-        { m: "m4", q: "The machine? ___ is off.", a: "It", x: ["He", "She"] },
-        { m: "m5", q: "We have ___ meeting every morning. ___ meeting is at seven.", a: "a / The", x: ["the / A", "a / A"] }
-      ],
-      speaking: { prompt: "Record 1 minute. Stand up. Say what you wear on deck, and what a crew mate wears. Six sentences.", fr: "Enregistre 1 minute. Mets-toi debout. Dis ce que tu portes sur le pont, et ce qu'un collègue porte. Six phrases.",
-        model: "On deck, I wear a hard hat, safety glasses, gloves and safety boots. Near the machines, I wear ear protection. My crew mate wears the same PPE. He wears a hard hat. We wear our PPE all the time on deck.",
-        checks: ["I said he wears, with the s.", "I said five PPE words.", "I did not stop to translate."] },
-      hw: "Homework: go back to Step 3 and shadow the first two sentences of the briefing three more times. 3 minutes.",
-      hwFr: "Pour la maison : reviens à l'étape 3 et refais le shadowing des deux premières phrases du briefing, trois fois. 3 minutes."
+     "en": "I come from France. I speak French and some English.",
+     "fr": "Je viens de France. Je parle français et un peu anglais."
     },
     {
-      n: 3, title: "Rules: you have to, you can't, please use", theme: "Instructions and permissions",
-      why: "On a platform, rules come fast: you have to, you can't, please use. The morning briefing has these three forms in real speech, in paragraphs 3 and 4. You heard this recording on Day 2, so today your ear can focus on the rules only.",
-      phrases: [
-        { en: "You have to wear your PPE on deck.", fr: "Tu dois porter ton EPI sur le pont." },
-        { en: "You can't use your phone on deck.", fr: "Tu ne peux pas utiliser ton téléphone sur le pont." },
-        { en: "Please use the handrail on the stairs.", fr: "Utilise la rampe dans les escaliers, s'il te plaît." },
-        { en: "Can I go into this area?", fr: "Je peux entrer dans cette zone ?" },
-        { en: "Do I need a permit to work for this job?", fr: "J'ai besoin d'un permis de travail pour ce travail ?" },
-        { en: "Yes, you can. No, you can't. Ask the supervisor first.", fr: "Oui, tu peux. Non, tu ne peux pas. Demande d'abord au superviseur." }
-      ],
-      listening: { rec: "briefing", focus: "Second time with this recording. Today, listen to paragraphs 3 and 4: the car park and the canteen.",
-        q: [
-          { q: "Before 8.30 a.m., people use...", a: "the small car park on Brown Street.", x: ["the church car park.", "the canteen."], fr: "Avant 8 h 30, les gens utilisent..." },
-          { q: "People have to leave the church car park...", a: "before 6 p.m.", x: ["before 8.30 a.m.", "after 6 p.m."], fr: "Les gens doivent quitter le parking de l'église..." },
-          { q: "In the canteen, you can't pay with...", a: "cash.", x: ["a smartphone.", "a company ID card."], fr: "À la cantine, on ne peut pas payer avec..." }
-        ],
-        echo: [
-          { ref: "Paragraph 3, sentence 1", t: "Don't worry, we've found a solution." },
-          { ref: "Paragraph 3, sentence 5, second part", t: "you have to leave before 6 p.m." },
-          { ref: "Paragraph 4, sentence 2", t: "So, you can't use cash for payments any more." }
-        ] },
-      shadow: { rec: "briefing", ref: "Paragraph 4, sentences 2 and 3", from: "So, you can't use cash" },
-      dictation: ["You have to wear your PPE on deck.", "You can't use your phone here.", "Can I go into this area?"],
-      pairs: [
-        { a: "permit", b: "permission", t: "→", x: ["permanent", "promise"], fr: "permit (un permis) → permission (la permission)" },
-        { a: "have to", b: "must", t: "=", x: ["can", "want"], fr: "have to = must : devoir" },
-        { a: "not allowed", b: "forbidden", t: "=", x: ["free", "finished"], fr: "not allowed = forbidden : interdit" },
-        { a: "area", b: "zone", t: "=", x: ["air", "hour"], fr: "area = zone : la zone" },
-        { a: "instruct", b: "instruction", t: "→", x: ["instrument", "instead"], fr: "instruct (donner une consigne) → instruction (une consigne)" }
-      ],
-      mistakes: [
-        { m: "m5", q: "Is there ___ briefing today? Yes, ___ briefing is at six.", a: "a / the", x: ["the / a", "a / a"] },
-        { m: "m1", q: "You have to be on deck at six ___ the morning.", a: "in", x: ["at", "on"] },
-        { m: "m4", q: "This pump is new. ___ is off now.", a: "It", x: ["He", "She"] },
-        { m: "m6", q: "Choose the correct question.", a: "Who do you work with?", x: ["Who you work with?", "Who work you with?"] }
-      ],
-      speaking: { prompt: "Record 1 minute. Say 3 rules for the platform with You have to, You can't and Please. Then ask 2 questions with Can I.", fr: "Enregistre 1 minute. Dis 3 règles de la plateforme avec You have to, You can't et Please. Puis pose 2 questions avec Can I.",
-        model: "You have to wear your PPE on deck. You can't use your phone here. Please use the handrail. Can I go into this area? Can I start the job now?",
-        checks: ["I said three rules.", "I said can't clearly, with the t at the end.", "I asked two questions with Can I."] },
-      hw: "Homework: go back to Step 2 and play paragraphs 3 and 4 one more time without the transcript. 2 minutes.",
-      hwFr: "Pour la maison : reviens à l'étape 2 et réécoute les paragraphes 3 et 4 une fois, sans la transcription. 2 minutes."
+     "en": "I work in the morning this week.",
+     "fr": "Je travaille le matin cette semaine."
     },
     {
-      n: 4, title: "Can you say that again? Names, numbers, read back", theme: "Talking with the crew",
-      why: "A multinational crew means many accents and a name, Gwénolé, that nobody can spell. In Leaving a message, Jane reads a phone number back, she gets it wrong, and Peter corrects her. This is the habit you need for every number and every instruction on the platform.",
-      phrases: [
-        { en: "Sorry, can you say that again, please?", fr: "Désolé, tu peux répéter, s'il te plaît ?" },
-        { en: "Can I read that back to you?", fr: "Je peux te le relire pour vérifier ?" },
-        { en: "My name is Gwénolé. I spell it: G, W, E, N, O, L, E.", say: "My name is Gwénolé. I spell it: G. W. E. N. O. L. E.", fr: "Je m'appelle Gwénolé. Je l'épelle : G, W, E, N, O, L, E." },
-        { en: "Is that fifteen or fifty?", fr: "C'est quinze ou cinquante ?" },
-        { en: "Sorry, no. It's valve number nine.", fr: "Désolé, non. C'est la vanne numéro neuf." },
-        { en: "OK, I understand. Thank you.", fr: "D'accord, je comprends. Merci." }
-      ],
-      listening: { rec: "message", focus: "First time with this recording. Today, listen to lines 1 to 9: the phone number.",
-        q: [
-          { q: "Where is Maria Fernandez?", a: "On her lunch break.", x: ["In a meeting.", "On holiday."], fr: "Où est Maria Fernandez ?" },
-          { q: "Who calls?", a: "Peter Griffin.", x: ["Jane Solomon.", "Maria Fernandez."], fr: "Qui appelle ?" },
-          { q: "Jane reads the phone number back. Is it correct the first time?", a: "No. Peter corrects it.", x: ["Yes, it is correct.", "She does not read it back."], fr: "Jane relit le numéro de téléphone. Est-il correct la première fois ?" }
-        ],
-        echo: [
-          { ref: "Line 3, second sentence", t: "She's not in the office at the moment." },
-          { ref: "Line 4, first question", t: "Could you take a message, please?" },
-          { ref: "Line 5", t: "Sure. Could you give me your number?" }
-        ] },
-      shadow: { rec: "message", ref: "Lines 4 to 9", from: "Oh. Could you take a message" },
-      dictation: ["Can you say that again, please?", "Can I read that back to you?", "It's valve number nine."],
-      pairs: [
-        { a: "repeat", b: "say again", t: "=", x: ["say goodbye", "speak fast"], fr: "repeat = say again : répéter" },
-        { a: "spell", b: "spelling", t: "→", x: ["smell", "spill"], fr: "spell (épeler) → spelling (l'orthographe)" },
-        { a: "call", b: "phone", t: "=", x: ["cold", "close"], fr: "call = phone : appeler, téléphoner" },
-        { a: "correct", b: "right", t: "=", x: ["wrong", "late"], fr: "correct = right : correct, juste" },
-        { a: "check", b: "verify", t: "=", x: ["change", "choose"], fr: "check = verify : vérifier" }
-      ],
-      mistakes: [
-        { m: "m3", q: "He speaks English very ___ .", a: "well", x: ["good", "nice"] },
-        { m: "m6", q: "Your crew mate went to Lyon. Ask him:", a: "Who did you go with?", x: ["With who did you went?", "Who you went with?"] },
-        { m: "m2", q: "My first day on the platform? ___", a: "I really enjoyed it.", x: ["I have much enjoy it.", "I much enjoyed."] },
-        { m: "m7", q: "I think about my family and I ___ nostalgic.", a: "feel", x: ["have", "do"] }
-      ],
-      speaking: { prompt: "Record 1 minute. A crew mate says a number too fast. Stop him politely, read the number back, then spell your name for him.", fr: "Enregistre 1 minute. Un collègue dit un numéro trop vite. Arrête-le poliment, relis-lui le numéro, puis épelle ton prénom.",
-        model: "Sorry, can you say that again, please? Can I read that back to you? Valve number nine. Is that correct? My name is Gwénolé. I spell it: G, W, E, N, O, L, E.",
-        checks: ["I spelled my name with English letters: G like jee, E like ee.", "I read one number back.", "I said please."] },
-      hw: "Homework: go back to Step 3 and shadow lines 6 to 9 two more times. Say the numbers with Peter and Jane. 2 minutes.",
-      hwFr: "Pour la maison : reviens à l'étape 3 et refais le shadowing des lignes 6 à 9, deux fois. Dis les chiffres avec Peter et Jane. 2 minutes."
+     "en": "Can you speak slowly, please?",
+     "fr": "Tu peux parler lentement, s'il te plaît ?"
     },
     {
-      n: 5, title: "It is down: report a fault", theme: "Reporting a fault",
-      why: "In class you said he is off for a machine. In English a machine is it: it is down, it is off. Today you build fault reports in the present simple. In the recording, Peter leaves a clear message: who he is, what it is about, what he needs. A fault report has the same order.",
-      phrases: [
-        { en: "The pump is down.", fr: "La pompe est en panne." },
-        { en: "It is off. It does not start.", fr: "Elle est éteinte. Elle ne démarre pas." },
-        { en: "There is a leak near the valve.", fr: "Il y a une fuite près de la vanne." },
-        { en: "The alarm does not work.", fr: "L'alarme ne marche pas." },
-        { en: "I need to report a fault.", fr: "Je dois signaler une panne." },
-        { en: "Can you tell the supervisor, please?", fr: "Tu peux prévenir le superviseur, s'il te plaît ?" }
-      ],
-      listening: { rec: "message", focus: "Second time with this recording. Today, listen to lines 10 to 21: the message.",
-        q: [
-          { q: "Peter's message is about...", a: "the PXO project.", x: ["a new phone.", "a lunch break."], fr: "Le message de Peter concerne..." },
-          { q: "What does Peter need?", a: "The new project figures.", x: ["A new email address.", "A meeting room."], fr: "De quoi Peter a-t-il besoin ?" },
-          { q: "What does Jane do with the email address?", a: "She reads it back.", x: ["She forgets it.", "She sends an email."], fr: "Que fait Jane avec l'adresse e-mail ?" }
-        ],
-        echo: [
-          { ref: "Line 10, second sentence, first part", t: "Please ask her to call me back" },
-          { ref: "Line 15", t: "Can I read that back to you?" },
-          { ref: "Line 19", t: "OK. I'll tell her you called." }
-        ] },
-      shadow: { rec: "message", ref: "Lines 10 and 11", from: "Yes. Please ask her" },
-      dictation: ["The pump is down.", "It does not start.", "There is a leak near the valve."],
-      pairs: [
-        { a: "down", b: "not working", t: "=", x: ["not here", "on deck"], fr: "down = not working : en panne" },
-        { a: "break", b: "broken", t: "→", x: ["brake", "bring"], fr: "break (casser) → broken (cassé)" },
-        { a: "fault", b: "problem", t: "=", x: ["floor", "answer"], fr: "fault = problem : la panne, le défaut" },
-        { a: "repair", b: "fix", t: "=", x: ["report", "find"], fr: "repair = fix : réparer" },
-        { a: "switch off", b: "turn off", t: "=", x: ["turn on", "take off"], fr: "switch off = turn off : éteindre" }
-      ],
-      mistakes: [
-        { m: "m4", q: "The generator is down. ___ does not start.", a: "It", x: ["He", "She"] },
-        { m: "m5", q: "I see ___ leak on deck. ___ leak is near the pump.", a: "a / The", x: ["the / A", "a / A"] },
-        { m: "m1", q: "The pump stops every day ___ the morning.", a: "in", x: ["at", "on"] },
-        { m: "m3", q: "The alarm does not work ___ .", a: "well", x: ["good", "nice"] }
-      ],
-      speaking: { prompt: "Record 1 minute. Call the supervisor. Say who you are, what is down, where it is, and what you need.", fr: "Enregistre 1 minute. Appelle le superviseur. Dis qui tu es, ce qui est en panne, où c'est, et ce dont tu as besoin.",
-        model: "Hello, this is Gwénolé. I need to report a fault. The pump on deck is down. It does not start. There is a leak near the valve. Can you send someone, please?",
-        checks: ["I said it for the machine, not he.", "I said where the fault is.", "I asked for help with Can you."] },
-      hw: "Homework: go back to Step 6 and say the four correct sentences aloud two times. 2 minutes.",
-      hwFr: "Pour la maison : reviens à l'étape 6 et dis les quatre phrases correctes à voix haute, deux fois. 2 minutes."
+     "en": "Sorry, I do not understand. Can you say that again?",
+     "fr": "Désolé, je ne comprends pas. Tu peux répéter ?"
     },
     {
-      n: 6, title: "Your story: the weekend in Lyon", theme: "Past-tense stories",
-      why: "Crews talk about home at meal times. Your Lyon story from the cahier of 2 December is ready: went, visited, had, enjoyed. Today you tell it without the page so it becomes automatic. You need these same past verbs on Day 9 for a fault report.",
-      phrases: [
-        { en: "Last weekend I went to Lyon.", fr: "Le week-end dernier, je suis allé à Lyon." },
-        { en: "I visited two museums.", fr: "J'ai visité deux musées." },
-        { en: "There was the real Batmobile.", fr: "Il y avait la vraie Batmobile." },
-        { en: "We had a traditional meal in a bouchon.", fr: "Nous avons pris un repas traditionnel dans un bouchon." },
-        { en: "I really enjoyed it.", fr: "J'ai beaucoup aimé." },
-        { en: "Today I feel nostalgic.", fr: "Aujourd'hui, je ressens de la nostalgie." }
-      ],
-      listening: { rec: "series", focus: "You know this recording. Today, listen to lines 13 to 21: the end.",
-        q: [
-          { q: "What did the man not like about this series?", a: "It was shorter: seven episodes instead of ten.", x: ["The dragon.", "The books."], fr: "Qu'est-ce que l'homme n'a pas aimé dans cette saison ?" },
-          { q: "Who is the woman's favourite character now?", a: "Cersei.", x: ["Tyrion.", "Jaime."], fr: "Quel est le personnage préféré de la femme maintenant ?" },
-          { q: "Why does she like this character?", a: "She is unpredictable.", x: ["She becomes a good person.", "She has a happy ending."], fr: "Pourquoi aime-t-elle ce personnage ?" }
-        ],
-        echo: [
-          { ref: "Line 13, end of the second sentence", t: "it was shorter than the others" },
-          { ref: "Line 17", t: "So, is Tyrion still your favourite character?" },
-          { ref: "Line 21, second sentence", t: "You don't have to like a character for them to be your favourite!" }
-        ] },
-      shadow: { rec: "series", ref: "Lines 17 to 19", from: "So, is Tyrion still" },
-      dictation: ["Last weekend I went to Lyon.", "I visited two museums.", "We had a traditional meal."],
-      pairs: [
-        { a: "film", b: "movie", t: "=", x: ["museum", "model"], fr: "film (UK) = movie (US) : un film" },
-        { a: "tradition", b: "traditional", t: "→", x: ["translation", "train"], fr: "tradition → traditional (traditionnel)" },
-        { a: "nostalgia", b: "nostalgic", t: "→", x: ["national", "nose"], fr: "nostalgia (la nostalgie) → nostalgic (nostalgique)" },
-        { a: "enjoy", b: "like a lot", t: "=", x: ["join", "try"], fr: "enjoy = like a lot : beaucoup aimer" },
-        { a: "visit", b: "visitor", t: "→", x: ["vision", "video"], fr: "visit (visiter) → visitor (un visiteur)" }
-      ],
-      mistakes: [
-        { m: "m2", q: "Lyon was great. I ___ it.", a: "really enjoyed", x: ["have much enjoy", "much enjoyed"] },
-        { m: "m6", q: "Your crew mate went to Lyon too. Ask him:", a: "Who did you go with?", x: ["With who you went?", "Who did you went with?"] },
-        { m: "m7", q: "I saw the real Batmobile and I ___ nostalgic.", a: "felt", x: ["had", "was feel"] },
-        { m: "m1", q: "We visited the film museum ___ the morning.", a: "in", x: ["at", "on"] }
-      ],
-      speaking: { prompt: "Record 1 to 2 minutes. A crew mate asks: What did you do on your last weekend at home? Tell the Lyon story. Do not read.", fr: "Enregistre 1 à 2 minutes. Un collègue te demande ce que tu as fait pendant ton dernier week-end à la maison. Raconte Lyon. Ne lis pas.",
-        model: "I went to Lyon. I visited two museums: a museum of illusions and a film museum. There was the real Batmobile. We had a traditional meal in a bouchon. I really enjoyed it. Today I feel nostalgic.",
-        checks: ["I used went, visited and had.", "I said: I really enjoyed it.", "I spoke for one minute without French."] },
-      hw: "Homework: go back to Step 7 and tell the Lyon story one more time, to a mirror. 2 minutes.",
-      hwFr: "Pour la maison : reviens à l'étape 7 et raconte Lyon encore une fois, devant un miroir. 2 minutes."
-    },
-    {
-      n: 7, title: "Warnings and alarms", theme: "Safety rules",
-      why: "A warning is short, and you have no time to translate from French. Today you train short orders: Stop, Be careful, Go to the muster point. The briefing gives you the same grammar in real speech: It will be closed, and Don't worry.",
-      phrases: [
-        { en: "Stop! Do not touch that.", fr: "Stop ! Ne touche pas à ça." },
-        { en: "Be careful. The deck is wet.", fr: "Fais attention. Le pont est mouillé." },
-        { en: "This area is closed. Do not enter.", fr: "Cette zone est fermée. N'entre pas." },
-        { en: "When you hear the alarm, go to the muster point.", fr: "Quand tu entends l'alarme, va au point de rassemblement." },
-        { en: "This is a drill.", fr: "C'est un exercice." },
-        { en: "Are you OK?", fr: "Tu vas bien ?" }
-      ],
-      listening: { rec: "briefing", focus: "Third time with this recording. Today, listen to paragraphs 2 and 3: what is closed, and where people go.",
-        q: [
-          { q: "What is closed next month?", a: "The staff car park.", x: ["The canteen.", "The office."], fr: "Qu'est-ce qui est fermé le mois prochain ?" },
-          { q: "The church car park is...", a: "a five-minute walk away.", x: ["one hour away.", "closed in the morning."], fr: "Le parking de l'église est..." },
-          { q: "After 8.30 a.m., people should go...", a: "directly to the church car park.", x: ["to Brown Street.", "home."], fr: "Après 8 h 30, les gens doivent aller..." }
-        ],
-        echo: [
-          { ref: "Paragraph 2, sentence 3", t: "It will be closed during that time." },
-          { ref: "Paragraph 3, sentence 1", t: "Don't worry, we've found a solution." },
-          { ref: "Paragraph 3, sentence 4", t: "It's only a five-minute walk away." }
-        ] },
-      shadow: { rec: "briefing", ref: "Paragraph 2, sentences 1 to 3", from: "I have two more quick points." },
-      dictation: ["This area is closed.", "Do not touch that.", "Go to the muster point."],
-      pairs: [
-        { a: "warn", b: "warning", t: "→", x: ["warm", "worker"], fr: "warn (avertir) → warning (un avertissement)" },
-        { a: "danger", b: "dangerous", t: "→", x: ["damage", "daughter"], fr: "danger → dangerous (dangereux)" },
-        { a: "Be careful!", b: "Watch out!", t: "=", x: ["Come in!", "Sit down!"], fr: "Be careful! = Watch out! : Attention !" },
-        { a: "closed", b: "shut", t: "=", x: ["open", "clean"], fr: "closed = shut : fermé" },
-        { a: "enter", b: "go in", t: "=", x: ["go out", "go up"], fr: "enter = go in : entrer" }
-      ],
-      mistakes: [
-        { m: "m5", q: "When you hear the alarm, go to ___ muster point.", a: "the", x: ["a", "(no word)"] },
-        { m: "m4", q: "The alarm? ___ is off.", a: "It", x: ["He", "She"] },
-        { m: "m3", q: "Can you hear the alarm ___ ?", a: "well", x: ["good", "nice"] },
-        { m: "m6", q: "Choose the correct question.", a: "Who do you work with today?", x: ["Who you work with today?", "Who do you work today with?"] }
-      ],
-      speaking: { prompt: "Record 1 minute. You see a wet deck and a closed area. Warn two crew mates. Then say what to do when the alarm sounds.", fr: "Enregistre 1 minute. Tu vois un pont mouillé et une zone fermée. Préviens deux collègues. Puis dis quoi faire quand l'alarme sonne.",
-        model: "Stop! Be careful. The deck is wet. This area is closed. Do not enter. When you hear the alarm, go to the muster point.",
-        checks: ["I said the warnings loud and clear.", "I said the muster point, with the.", "I did not translate from French."] },
-      hw: "Homework: go back to Step 1 and say the 6 warnings loud, two times. 2 minutes.",
-      hwFr: "Pour la maison : reviens à l'étape 1 et dis les 6 avertissements à voix forte, deux fois. 2 minutes."
-    },
-    {
-      n: 8, title: "Could we change the time? Polite requests", theme: "Instructions and permissions",
-      why: "Your recorded mistake, a meeting or the meeting, is in line 1 of this recording: the meeting next Tuesday. Lucy also asks politely to move a time. On a platform you ask the same thing for a shift, a break or a toolbox talk.",
-      phrases: [
-        { en: "Do you have a minute?", fr: "Tu as une minute ?" },
-        { en: "Would it be possible to change my shift?", fr: "Est-ce que ce serait possible de changer mon poste ?" },
-        { en: "Could we start the job at nine?", fr: "On pourrait commencer le travail à neuf heures ?" },
-        { en: "Can I take my break now?", fr: "Je peux prendre ma pause maintenant ?" },
-        { en: "No problem. Sorry, that is not possible today.", fr: "Pas de problème. Désolé, ce n'est pas possible aujourd'hui." },
-        { en: "What time is the toolbox talk?", fr: "À quelle heure est le toolbox talk (le point sécurité avant le travail) ?" }
-      ],
-      listening: { rec: "meeting", focus: "First time with this recording. Today, listen to lines 1 to 7: the new time.",
-        q: [
-          { q: "At the start, when is the meeting?", a: "Next Tuesday at 11.", x: ["Next Monday at 9.", "Today at 12."], fr: "Au début, quand est la réunion ?" },
-          { q: "What does Lucy want?", a: "To move the meeting.", x: ["To cancel the meeting.", "To miss the meeting."], fr: "Que veut Lucy ?" },
-          { q: "What is the new time?", a: "9 o'clock.", x: ["1 p.m.", "12 o'clock."], fr: "Quelle est la nouvelle heure ?" }
-        ],
-        echo: [
-          { ref: "Line 1, question", t: "Do you have a minute to talk about the meeting next Tuesday?" },
-          { ref: "Line 3, last sentence", t: "Would it be possible to move it?" },
-          { ref: "Line 5, first sentence", t: "Could we make it 9 o'clock?" }
-        ] },
-      shadow: { rec: "meeting", ref: "Lines 1 to 3", from: "Hi, Anna. Do you have a minute" },
-      dictation: ["Do you have a minute?", "Could we start the job at nine?", "What time is the toolbox talk?"],
-      pairs: [
-        { a: "move (a time)", b: "change", t: "=", x: ["keep", "miss"], fr: "move = change : déplacer, changer (une heure)" },
-        { a: "possible", b: "impossible", t: "→", x: ["positive", "popular"], fr: "possible → impossible" },
-        { a: "postpone", b: "move to later", t: "=", x: ["move to earlier", "cancel"], fr: "postpone = move to later : reporter à plus tard" },
-        { a: "meet", b: "meeting", t: "→", x: ["meat", "metre"], fr: "meet (se réunir) → meeting (une réunion)" },
-        { a: "confirm", b: "confirmation", t: "→", x: ["conversation", "competition"], fr: "confirm (confirmer) → confirmation" }
-      ],
-      mistakes: [
-        { m: "m5", q: "Do you have a minute to talk about ___ meeting next Tuesday?", a: "the", x: ["a", "(no word)"] },
-        { m: "m5", q: "There is ___ meeting today, but I do not know the time.", a: "a", x: ["the", "(no word)"] },
-        { m: "m1", q: "The toolbox talk is ___ the morning, at six.", a: "in", x: ["at", "on"] },
-        { m: "m2", q: "Thank you for the safety training. I ___ it.", a: "really enjoyed", x: ["have much enjoy", "much enjoyed"] }
-      ],
-      speaking: { prompt: "Record 1 minute. Ask your supervisor to change the time of your shift on Tuesday. Say why in one sentence. Be polite.", fr: "Enregistre 1 minute. Demande à ton superviseur de changer l'heure de ton poste mardi. Dis pourquoi en une phrase. Sois poli.",
-        model: "Do you have a minute? I have a small problem with my shift on Tuesday. Would it be possible to change it? Could I start at nine? Thank you. That really helps me.",
-        checks: ["I started with: Do you have a minute?", "I used Could or Would it be possible.", "I said the reason in one short sentence."] },
-      hw: "Homework: go back to Step 3 and shadow lines 1 to 3 two more times. 2 minutes.",
-      hwFr: "Pour la maison : reviens à l'étape 3 et refais le shadowing des lignes 1 à 3, deux fois. 2 minutes."
-    },
-    {
-      n: 9, title: "I saw a leak: report in the past", theme: "Reporting a fault",
-      why: "A real fault report is in the past: I saw, I stopped, I told. You know the past from your Lyon story on Day 6. Today you move the same verbs to the platform. You listen to the whole of Leaving a message to copy the order of a clear message.",
-      phrases: [
-        { en: "At six in the morning, I saw a leak on deck.", fr: "À six heures du matin, j'ai vu une fuite sur le pont." },
-        { en: "The pump was down.", fr: "La pompe était en panne." },
-        { en: "I stopped the job.", fr: "J'ai arrêté le travail." },
-        { en: "I told the supervisor.", fr: "J'ai prévenu le superviseur." },
-        { en: "Nobody was hurt.", fr: "Personne n'a été blessé." },
-        { en: "The team fixed it in the afternoon.", fr: "L'équipe l'a réparée l'après-midi." }
-      ],
-      listening: { rec: "message", focus: "Third time with this recording. Today, listen to the whole call and the order of the message.",
-        q: [
-          { q: "How does Jane answer the phone?", a: "She says the department and her name.", x: ["She says only hello.", "She says her phone number."], fr: "Comment Jane répond-elle au téléphone ?" },
-          { q: "What does Peter ask Jane to tell Maria?", a: "To call him back.", x: ["To come to his office.", "To send a letter."], fr: "Qu'est-ce que Peter demande à Jane de dire à Maria ?" },
-          { q: "Why does Peter give his email address too?", a: "Maybe he is in a meeting when she calls back.", x: ["His phone is down.", "He has no phone."], fr: "Pourquoi Peter donne-t-il aussi son adresse e-mail ?" }
-        ],
-        echo: [
-          { ref: "Line 5", t: "Sure. Could you give me your number?" },
-          { ref: "Line 10, second sentence, first part", t: "Please ask her to call me back" },
-          { ref: "Line 19", t: "OK. I'll tell her you called." }
-        ] },
-      shadow: { rec: "message", ref: "Lines 1 to 5", from: "Hello, this is the sales department." },
-      dictation: ["I saw a leak on deck.", "I stopped the job.", "I told the supervisor."],
-      pairs: [
-        { a: "tell", b: "inform", t: "=", x: ["ask", "forget"], fr: "tell = inform : prévenir, informer" },
-        { a: "hurt", b: "injured", t: "=", x: ["happy", "hungry"], fr: "hurt = injured : blessé" },
-        { a: "stop (a machine)", b: "shut down", t: "=", x: ["start up", "speed up"], fr: "stop = shut down : arrêter (une machine)" },
-        { a: "leak", b: "leaking", t: "→", x: ["looking", "locking"], fr: "leak (une fuite, fuir) → leaking (qui fuit)" },
-        { a: "supervise", b: "supervisor", t: "→", x: ["supermarket", "surprise"], fr: "supervise (superviser) → supervisor (le superviseur)" }
-      ],
-      mistakes: [
-        { m: "m4", q: "I checked the pump. ___ was down.", a: "It", x: ["He", "She"] },
-        { m: "m1", q: "I saw the leak at six ___ the morning.", a: "in", x: ["at", "on"] },
-        { m: "m6", q: "You told someone about the leak. The supervisor asks:", a: "Who did you talk to?", x: ["To who did you talked?", "Who you talked to?"] },
-        { m: "m2", q: "The safety training was very good. I ___ it.", a: "really enjoyed", x: ["have much enjoy", "enjoyed much"] }
-      ],
-      speaking: { prompt: "Record 1 to 2 minutes. Tell your supervisor about a fault this morning: when, where, what you saw, what you did.", fr: "Enregistre 1 à 2 minutes. Raconte à ton superviseur une panne de ce matin : quand, où, ce que tu as vu, ce que tu as fait.",
-        model: "At six in the morning, I saw a leak on deck, near the pump. The pump was down. I stopped the job and I told the supervisor. Nobody was hurt. The team fixed it in the afternoon.",
-        checks: ["I used saw, stopped and told.", "I said: in the morning.", "I said it for the pump."] },
-      hw: "Homework: go back to Step 4 and do the dictation one more time. 3 minutes.",
-      hwFr: "Pour la maison : reviens à l'étape 4 et refais la dictée une fois. 3 minutes."
-    },
-    {
-      n: 10, title: "Talk at meal time: series, opinions, questions", theme: "The series",
-      why: "Getting by with a multinational crew is also small talk. You can already talk about a series, from your cahier of 2 December. Today you ask the questions, because asking is harder than answering when you translate from French: Did you see it? Who did you go with?",
-      phrases: [
-        { en: "Did you see the last episode?", fr: "Tu as vu le dernier épisode ?" },
-        { en: "What did you do on your days off?", fr: "Qu'est-ce que tu as fait pendant tes jours de repos ?" },
-        { en: "Who did you go with?", fr: "Avec qui es-tu parti ?" },
-        { en: "What is your favourite series?", fr: "Quelle est ta série préférée ?" },
-        { en: "It was the best episode.", fr: "C'était le meilleur épisode." },
-        { en: "I liked it, but it was a bit predictable.", fr: "J'ai aimé, mais c'était un peu prévisible." }
-      ],
-      listening: { rec: "series", focus: "You know this recording. Today, listen to the whole chat, at natural speed.",
-        q: [
-          { q: "The woman says this series is...", a: "more predictable than before.", x: ["better than the others.", "too long."], fr: "La femme dit que cette saison est..." },
-          { q: "How many episodes are in this series?", a: "Seven.", x: ["Ten.", "Twelve."], fr: "Combien d'épisodes y a-t-il dans cette saison ?" },
-          { q: "The man says: you don't have to ___ a character for them to be your favourite.", a: "like", x: ["know", "see"], fr: "L'homme dit : pas besoin de ___ un personnage pour qu'il soit ton préféré." }
-        ],
-        echo: [
-          { ref: "Line 1", t: "So, did you see the final episode last night?" },
-          { ref: "Line 4", t: "It was by far the best episode, definitely." },
-          { ref: "Line 8, second part", t: "it's a lot more predictable than it used to be" }
-        ] },
-      shadow: { rec: "series", ref: "Lines 1 to 5", from: "So, did you see" },
-      dictation: ["Did you see the last episode?", "Who did you go with?", "What did you do on your days off?"],
-      pairs: [
-        { a: "predict", b: "predictable", t: "→", x: ["practical", "president"], fr: "predict (prévoir) → predictable (prévisible)" },
-        { a: "final", b: "last", t: "=", x: ["first", "fine"], fr: "final = last : dernier" },
-        { a: "surprise", b: "surprising", t: "→", x: ["supervising", "suppose"], fr: "surprise → surprising (surprenant)" },
-        { a: "amazing", b: "very good", t: "=", x: ["very bad", "very long"], fr: "amazing = very good : génial" },
-        { a: "favourite", b: "the one I like best", t: "=", x: ["the one I see first", "the one I forget"], fr: "favourite = the one I like best : préféré" }
-      ],
-      mistakes: [
-        { m: "m2", q: "The final episode? ___", a: "I really enjoyed it.", x: ["I have much enjoy it.", "I much enjoyed."] },
-        { m: "m6", q: "Your crew mate went to the cinema. Ask him:", a: "Who did you go with?", x: ["With who did you went?", "Who did you went with?"] },
-        { m: "m7", q: "Old films from my childhood: I ___ nostalgic.", a: "feel", x: ["have", "do"] },
-        { m: "m3", q: "The actors play ___ .", a: "well", x: ["good", "nice"] }
-      ],
-      speaking: { prompt: "Record 2 minutes. Play two people at meal time: ask 3 questions with did, then answer about your favourite series.", fr: "Enregistre 2 minutes. Joue deux personnes à table : pose 3 questions avec did, puis réponds sur ta série préférée.",
-        model: "Did you see the last episode? Who did you watch it with? What did you think? My favourite series is... My favourite character is... because... I really enjoyed the last season.",
-        checks: ["I asked three questions with did + base verb.", "I put with at the end of the question.", "I gave one opinion with because."] },
-      hw: "Homework: go back to Step 2 and play the recording one time without the transcript. 3 minutes.",
-      hwFr: "Pour la maison : reviens à l'étape 2 et réécoute l'enregistrement une fois, sans la transcription. 3 minutes."
-    },
-    {
-      n: 11, title: "Your handover: a short briefing", theme: "Instructions and permissions",
-      why: "Each shift tells the next shift what happened. The speaker in A morning briefing shows you the shape: say hello, give your points, ask for questions. Today you give your own briefing, with your fault sentences from Day 5 and Day 9 and your rules from Day 3.",
-      phrases: [
-        { en: "Hi, everyone. I will keep this quick.", fr: "Bonjour à tous. Je vais faire court." },
-        { en: "I have two points.", fr: "J'ai deux points." },
-        { en: "First, the pump on deck is down.", fr: "Premièrement, la pompe sur le pont est en panne." },
-        { en: "Second, the area near the valve is closed.", fr: "Deuxièmement, la zone près de la vanne est fermée." },
-        { en: "You have to use the other stairs.", fr: "Vous devez utiliser l'autre escalier." },
-        { en: "Are there any questions?", fr: "Est-ce qu'il y a des questions ?" }
-      ],
-      listening: { rec: "briefing", focus: "Fourth time with this recording. Today, listen to the shape: the start, the points, the end.",
-        q: [
-          { q: "After the first news, how many more quick points are there?", a: "Two.", x: ["One.", "Four."], fr: "Après la première information, combien de points rapides y a-t-il encore ?" },
-          { q: "The canteen has a new...", a: "cashless payment system.", x: ["menu.", "car park."], fr: "La cantine a un nouveau..." },
-          { q: "The money on the company ID card comes off...", a: "the salary at the end of each month.", x: ["a bank card every day.", "nothing: it is free."], fr: "L'argent de la carte d'entreprise est retiré..." }
-        ],
-        echo: [
-          { ref: "Paragraph 1, sentence 2", t: "I know you're all busy so I'll keep this briefing quick." },
-          { ref: "Paragraph 2, sentence 1", t: "I have two more quick points." },
-          { ref: "Last paragraph, last sentence", t: "Are there any questions?" }
-        ] },
-      shadow: { rec: "briefing", ref: "Paragraph 1, sentences 1 to 3, then the last paragraph", from: "Hi, everyone." },
-      dictation: ["I have two points.", "The area near the valve is closed.", "Are there any questions?"],
-      pairs: [
-        { a: "brief", b: "briefing", t: "→", x: ["bridge", "breathing"], fr: "brief (court) → briefing (une réunion courte)" },
-        { a: "quick", b: "fast", t: "=", x: ["slow", "late"], fr: "quick = fast : rapide" },
-        { a: "inform", b: "information", t: "→", x: ["inflation", "uniform"], fr: "inform (informer) → information (pas de s en anglais)" },
-        { a: "replace", b: "replacement", t: "→", x: ["replay", "repeat"], fr: "replace (remplacer) → replacement (le remplaçant)" },
-        { a: "handover", b: "shift change", t: "=", x: ["hand tool", "day off"], fr: "handover = shift change : la passation entre deux postes" }
-      ],
-      mistakes: [
-        { m: "m4", q: "The pump on deck? ___ is still down.", a: "It", x: ["He", "She"] },
-        { m: "m5", q: "I have ___ point about safety. ___ point is important.", a: "a / The", x: ["the / A", "a / A"] },
-        { m: "m3", q: "The night shift worked ___ .", a: "well", x: ["good", "nice"] },
-        { m: "m7", q: "After ten weeks offshore, I ___ nostalgic for home.", a: "feel", x: ["have", "am feel"] }
-      ],
-      speaking: { prompt: "Record 1 minute. Give a handover to the next shift: hello, two points, one rule, questions.", fr: "Enregistre 1 minute. Fais une passation au poste suivant : bonjour, deux points, une règle, les questions.",
-        model: "Hi, everyone. I will keep this quick. I have two points. First, the pump on deck is down. Second, the area near the valve is closed. You have to use the other stairs. Are there any questions?",
-        checks: ["I started with: Hi, everyone. I will keep this quick.", "I gave two points with First and Second.", "I finished with: Are there any questions?"] },
-      hw: "Homework: go back to Step 7 and give the handover again, a little faster. 1 minute.",
-      hwFr: "Pour la maison : reviens à l'étape 7 et refais la passation, un peu plus vite. 1 minute."
-    },
-    {
-      n: 12, title: "First day offshore: the full check", theme: "Full check",
-      why: "This is the last day of version 2. It mixes the six themes and all seven of your recorded mistakes. Stephen can then see what is automatic and what needs new days before 10 February 2027. Send him this day's answers with the email button.",
-      phrases: [
-        { en: "Hello, I am Gwénolé. I am new on this platform.", fr: "Bonjour, je suis Gwénolé. Je suis nouveau sur cette plateforme." },
-        { en: "Do I need a permit to work for this job?", fr: "J'ai besoin d'un permis de travail pour ce travail ?" },
-        { en: "Can I read that back to you?", fr: "Je peux te le relire pour vérifier ?" },
-        { en: "The pump is down. It does not start.", fr: "La pompe est en panne. Elle ne démarre pas." },
-        { en: "At six in the morning, I saw a leak on deck.", fr: "À six heures du matin, j'ai vu une fuite sur le pont." },
-        { en: "Did you get my message?", fr: "Tu as eu mon message ?" }
-      ],
-      listening: { rec: "meeting", focus: "Second time with this recording. Today, listen to lines 8 to 16: checking and confirming.",
-        q: [
-          { q: "Did Lucy get the agenda?", a: "Yes, she did.", x: ["No, she did not.", "She does not know."], fr: "Lucy a-t-elle reçu l'ordre du jour ?" },
-          { q: "Who tells everyone about the new time?", a: "Anna, by email.", x: ["Lucy, by phone.", "Sven."], fr: "Qui prévient tout le monde de la nouvelle heure ?" },
-          { q: "Is Lucy's report ready?", a: "Yes, it is ready.", x: ["No, not yet.", "She has no report."], fr: "Le rapport de Lucy est-il prêt ?" }
-        ],
-        echo: [
-          { ref: "Line 8, second question", t: "Did you get the agenda I sent out?" },
-          { ref: "Line 9, first sentence", t: "Yes, I did." },
-          { ref: "Line 11, second sentence", t: "I'll see him later." }
-        ] },
-      shadow: { rec: "meeting", ref: "Lines 8 to 11", from: "Do you need help" },
-      dictation: ["Do I need a permit to work?", "The pump is down.", "I saw a leak on deck."],
-      pairs: [
-        { a: "safe", b: "safety", t: "→", x: ["salary", "sofa"], fr: "safe (sûr) → safety (la sécurité)" },
-        { a: "down", b: "not working", t: "=", x: ["not safe", "not here"], fr: "down = not working : en panne" },
-        { a: "permit", b: "permission", t: "→", x: ["payment", "position"], fr: "permit (un permis) → permission (la permission)" },
-        { a: "repeat", b: "say again", t: "=", x: ["say hello", "say no"], fr: "repeat = say again : répéter" },
-        { a: "warn", b: "warning", t: "→", x: ["wearing", "walking"], fr: "warn (avertir) → warning (un avertissement)" }
-      ],
-      mistakes: [
-        { m: "m1", q: "My shift starts at six ___ the morning.", a: "in", x: ["at", "on"] },
-        { m: "m2", q: "My first week offshore? ___", a: "I really enjoyed it.", x: ["I have much enjoy it.", "I much enjoyed."] },
-        { m: "m3", q: "The crew works ___ together.", a: "well", x: ["good", "nice"] },
-        { m: "m4", q: "The generator? ___ is off.", a: "It", x: ["He", "She"] },
-        { m: "m5", q: "There is ___ toolbox talk every day. Today, ___ toolbox talk is at six.", a: "a / the", x: ["the / a", "a / a"] },
-        { m: "m6", q: "Your crew mate talks about his weekend. Ask him:", a: "Who did you go with?", x: ["With who did you went?", "Who you went with?"] },
-        { m: "m7", q: "I look at my photos of Lyon and I ___ nostalgic.", a: "feel", x: ["have", "do"] }
-      ],
-      speaking: { prompt: "Record 2 minutes. Your first day offshore: 1) introduce yourself, 2) ask one question about a rule, 3) report one fault, 4) ask a crew mate about his days off.", fr: "Enregistre 2 minutes. Ton premier jour offshore : 1) présente-toi, 2) pose une question sur une règle, 3) signale une panne, 4) demande à un collègue ce qu'il a fait pendant ses jours de repos.",
-        model: "Hello, I am Gwénolé. I am new on this platform. Do I need a permit to work for this job? The pump on deck is down. It does not start. Can you tell the supervisor, please? And you, what did you do on your days off? Who did you go with?",
-        checks: ["I introduced myself in the present simple.", "I asked one question about a rule.", "I reported one fault with it.", "I asked one question with did."] },
-      hw: "Homework: press the email button below and send this day to Stephen. 2 minutes.",
-      hwFr: "Pour la maison : appuie sur le bouton e-mail ci-dessous et envoie ce jour à Stephen. 2 minutes."
+     "en": "Where is the muster point, please?",
+     "fr": "Où est le point de rassemblement, s'il te plaît ?"
     }
-  ],
-  version: {
-    number: "2", date: "4 Dec 2026",
-    changes: [
-      "4 Dec 2026, version 2: your cahier of 2 December (Tell Your Story: The Weekend, The Series) becomes a daily practice page with 12 days of about 20 minutes.",
-      "New in version 2: three more real recordings (A morning briefing, Changing a meeting time, Leaving a message). The series chat from your cahier stays.",
-      "New in version 2: offshore themes from your goal (safety rules and warnings, instructions and permissions, reporting a fault, talking with the crew).",
-      "New in version 2: a My mistakes drill built from your 7 recorded mistakes, and a page that adapts to your ratings and your errors.",
-      "2 Dec 2026, version 1: the cahier Tell Your Story: The Weekend, The Series (the Lyon story and the series recording)."
+   ],
+   "listening": {
+    "rec": "series",
+    "focus": "You know this recording. Today, listen to lines 1 to 4.",
+    "q": [
+     {
+      "q": "What do the two friends talk about?",
+      "a": "The last episode of their series.",
+      "x": [
+       "A film at the cinema.",
+       "A book."
+      ],
+      "fr": "De quoi parlent les deux amis ?"
+     },
+     {
+      "q": "Did the woman watch the final episode?",
+      "a": "Yes, of course.",
+      "x": [
+       "No, she missed it.",
+       "She watched only half."
+      ],
+      "fr": "La femme a-t-elle regardé le dernier épisode ?"
+     },
+     {
+      "q": "What did the man love in the final scene?",
+      "a": "The dragon and the special effects.",
+      "x": [
+       "The music.",
+       "The actors' clothes."
+      ],
+      "fr": "Qu'est-ce que l'homme a adoré dans la scène finale ?"
+     }
     ],
-    cahier: "https://gwenole-tell-the-story.netlify.app/",
-    toLink: [
-      "Direct audio files (mp3) for the four recordings: not in the source. The page opens each British Council page in a new tab.",
-      "Time ranges for the lines: not in the source. The page uses line numbers, with no time codes.",
-      "The length of each recording: not in the source, so the page does not give it."
-    ],
-    toCheck: [
-      "PPE, hard hat, safety boots, safety glasses, gloves, ear protection",
-      "muster point, alarm, drill",
-      "permit to work, toolbox talk, handover, shift, days off",
-      "deck, handrail, the phone rule on deck, the other stairs",
-      "pump, valve, generator, leak, fault, it is down, shut down",
-      "supervisor, crew mate, Nobody was hurt"
+    "echo": [
+     {
+      "ref": "Line 1",
+      "t": "So, did you see the final episode last night?"
+     },
+     {
+      "ref": "Line 2, second part",
+      "t": "As if I would miss that!"
+     },
+     {
+      "ref": "Line 4",
+      "t": "It was by far the best episode, definitely."
+     }
     ]
+   },
+   "shadow": {
+    "rec": "series",
+    "ref": "Lines 1 to 4",
+    "from": "So, did you see"
+   },
+   "dictation": [
+    "I am new on this platform.",
+    "I work in the morning.",
+    "Can you say that again, please?"
+   ],
+   "pairs": [
+    {
+     "a": "crew",
+     "b": "team",
+     "t": "=",
+     "x": [
+      "tool",
+      "time"
+     ],
+     "fr": "crew = team : l'équipe"
+    },
+    {
+     "a": "safe",
+     "b": "safety",
+     "t": "→",
+     "x": [
+      "save",
+      "soft"
+     ],
+     "fr": "safe (sûr) → safety (la sécurité)"
+    },
+    {
+     "a": "begin",
+     "b": "start",
+     "t": "=",
+     "x": [
+      "stop",
+      "stay"
+     ],
+     "fr": "begin = start : commencer"
+    },
+    {
+     "a": "speak",
+     "b": "talk",
+     "t": "=",
+     "x": [
+      "take",
+      "walk"
+     ],
+     "fr": "speak = talk : parler"
+    },
+    {
+     "a": "work",
+     "b": "worker",
+     "t": "→",
+     "x": [
+      "word",
+      "walker"
+     ],
+     "fr": "work (travailler) → worker (un travailleur)"
+    }
+   ],
+   "mistakes": [
+    {
+     "m": "m1",
+     "q": "I work ___ the morning.",
+     "a": "in",
+     "x": [
+      "at",
+      "on"
+     ]
+    },
+    {
+     "m": "m2",
+     "q": "The weekend in Lyon? ___",
+     "a": "I really enjoyed it.",
+     "x": [
+      "I have much enjoy.",
+      "I much enjoyed."
+     ]
+    },
+    {
+     "m": "m3",
+     "q": "I do not speak English very ___ .",
+     "a": "well",
+     "x": [
+      "good",
+      "nice"
+     ]
+    },
+    {
+     "m": "m7",
+     "q": "I think about Lyon and I ___ nostalgic.",
+     "a": "feel",
+     "x": [
+      "have",
+      "do"
+     ]
+    }
+   ],
+   "speaking": {
+    "prompt": "Record 1 minute. Introduce yourself to a new crew mate: your name, your country, your languages, your shift. Do not read.",
+    "fr": "Enregistre 1 minute. Présente-toi à un nouveau collègue : ton prénom, ton pays, tes langues, ton poste. Ne lis pas.",
+    "model": "Hello, I am Gwénolé. I come from France. I speak French and some English. I am new on this platform. I work in the morning this week. Can you speak slowly, please?",
+    "checks": [
+     "I spoke for 45 seconds or more without French.",
+     "I said: in the morning.",
+     "I used short sentences: subject + verb."
+    ]
+   },
+   "hw": "Homework: go back to Step 1 and say the 6 phrases aloud two times without looking. 3 minutes.",
+   "hwFr": "Pour la maison : reviens à l'étape 1 et dis les 6 phrases à voix haute deux fois sans regarder. 3 minutes."
   },
-  footer: "Fluency Blocks · Stephen J. Blackman · Personal practice page for Gwénolé. The real recordings are from British Council LearnEnglish and open on their site. The Listen and Play buttons use a synthetic voice from your device. Your answers stay only on this device. Nothing is sent anywhere."
+  {
+   "n": 2,
+   "title": "PPE: what I wear, what he wears",
+   "theme": "Safety rules",
+   "why": "Safety-rule English is your first goal, and Stephen's plan says present simple first. PPE rules are present simple sentences: I wear, he wears, we wear. The briefing is a real A2 recording: it shows how one person gives information to a whole team, like at the start of a shift.",
+   "phrases": [
+    {
+     "en": "PPE means personal protective equipment.",
+     "fr": "PPE veut dire équipement de protection individuelle (EPI en français)."
+    },
+    {
+     "en": "I wear a hard hat and safety boots on deck.",
+     "fr": "Je porte un casque et des chaussures de sécurité sur le pont."
+    },
+    {
+     "en": "He wears safety glasses and gloves.",
+     "fr": "Il porte des lunettes de sécurité et des gants."
+    },
+    {
+     "en": "We wear ear protection near the machines.",
+     "fr": "Nous portons des protections auditives près des machines."
+    },
+    {
+     "en": "Do I need gloves for this job?",
+     "fr": "J'ai besoin de gants pour ce travail ?"
+    },
+    {
+     "en": "Where do I get my PPE?",
+     "fr": "Où est-ce que je récupère mon EPI ?"
+    }
+   ],
+   "listening": {
+    "rec": "briefing",
+    "focus": "First time with this recording. Listen for the general idea.",
+    "q": [
+     {
+      "q": "Who speaks in this recording?",
+      "a": "One person, to the whole team.",
+      "x": [
+       "Two friends.",
+       "A customer on the phone."
+      ],
+      "fr": "Qui parle dans cet enregistrement ?"
+     },
+     {
+      "q": "James Watson is...",
+      "a": "leaving at the end of this week.",
+      "x": [
+       "starting next month.",
+       "on holiday."
+      ],
+      "fr": "James Watson..."
+     },
+     {
+      "q": "What is the last question of the briefing?",
+      "a": "Are there any questions?",
+      "x": [
+       "Where is the car park?",
+       "Who is James Watson?"
+      ],
+      "fr": "Quelle est la dernière question du briefing ?"
+     }
+    ],
+    "echo": [
+     {
+      "ref": "Paragraph 1, sentence 1",
+      "t": "Hi, everyone."
+     },
+     {
+      "ref": "Paragraph 1, sentence 2",
+      "t": "I know you're all busy so I'll keep this briefing quick."
+     },
+     {
+      "ref": "Last paragraph, last sentence",
+      "t": "Are there any questions?"
+     }
+    ]
+   },
+   "shadow": {
+    "rec": "briefing",
+    "ref": "Paragraph 1, sentences 1 and 2",
+    "from": "Hi, everyone."
+   },
+   "dictation": [
+    "I wear a hard hat on deck.",
+    "He wears safety glasses.",
+    "Do I need gloves for this job?"
+   ],
+   "pairs": [
+    {
+     "a": "protect",
+     "b": "protection",
+     "t": "→",
+     "x": [
+      "project",
+      "protest"
+     ],
+     "fr": "protect (protéger) → protection (la protection)"
+    },
+    {
+     "a": "person",
+     "b": "personal",
+     "t": "→",
+     "x": [
+      "prison",
+      "present"
+     ],
+     "fr": "person (une personne) → personal (personnel, individuel)"
+    },
+    {
+     "a": "equipment",
+     "b": "gear",
+     "t": "=",
+     "x": [
+      "deck",
+      "rule"
+     ],
+     "fr": "equipment = gear : l'équipement, le matériel"
+    },
+    {
+     "a": "hard hat",
+     "b": "helmet",
+     "t": "=",
+     "x": [
+      "hammer",
+      "handrail"
+     ],
+     "fr": "hard hat = helmet : le casque"
+    },
+    {
+     "a": "job",
+     "b": "task",
+     "t": "=",
+     "x": [
+      "shift",
+      "break"
+     ],
+     "fr": "job = task : le travail à faire, la tâche"
+    }
+   ],
+   "mistakes": [
+    {
+     "m": "m3",
+     "q": "The new gloves protect my hands ___ .",
+     "a": "well",
+     "x": [
+      "good",
+      "nice"
+     ]
+    },
+    {
+     "m": "m1",
+     "q": "The briefing is at seven ___ the morning.",
+     "a": "in",
+     "x": [
+      "at",
+      "on"
+     ]
+    },
+    {
+     "m": "m4",
+     "q": "The machine? ___ is off.",
+     "a": "It",
+     "x": [
+      "He",
+      "She"
+     ]
+    },
+    {
+     "m": "m5",
+     "q": "We have ___ meeting every morning. ___ meeting is at seven.",
+     "a": "a / The",
+     "x": [
+      "the / A",
+      "a / A"
+     ]
+    },
+    {
+     "m": "m9",
+     "q": "The pump ___ at six every morning.",
+     "a": "starts",
+     "x": [
+      "start",
+      "starting"
+     ]
+    }
+   ],
+   "speaking": {
+    "prompt": "Record 1 minute. Stand up. Say what you wear on deck, and what a crew mate wears. Six sentences.",
+    "fr": "Enregistre 1 minute. Mets-toi debout. Dis ce que tu portes sur le pont, et ce qu'un collègue porte. Six phrases.",
+    "model": "On deck, I wear a hard hat, safety glasses, gloves and safety boots. Near the machines, I wear ear protection. My crew mate wears the same PPE. He wears a hard hat. We wear our PPE all the time on deck.",
+    "checks": [
+     "I said he wears, with the s.",
+     "I said five PPE words.",
+     "I did not stop to translate."
+    ]
+   },
+   "hw": "Homework: go back to Step 3 and shadow the first two sentences of the briefing three more times. 3 minutes.",
+   "hwFr": "Pour la maison : reviens à l'étape 3 et refais le shadowing des deux premières phrases du briefing, trois fois. 3 minutes."
+  },
+  {
+   "n": 3,
+   "title": "Rules: you have to, you can't, please use",
+   "theme": "Instructions and permissions",
+   "why": "On a platform, rules come fast: you have to, you can't, please use. The morning briefing has these three forms in real speech, in paragraphs 3 and 4. You heard this recording on Day 2, so today your ear can focus on the rules only.",
+   "phrases": [
+    {
+     "en": "You have to wear your PPE on deck.",
+     "fr": "Tu dois porter ton EPI sur le pont."
+    },
+    {
+     "en": "You can't use your phone on deck.",
+     "fr": "Tu ne peux pas utiliser ton téléphone sur le pont."
+    },
+    {
+     "en": "Please use the handrail on the stairs.",
+     "fr": "Utilise la rampe dans les escaliers, s'il te plaît."
+    },
+    {
+     "en": "Can I go into this area?",
+     "fr": "Je peux entrer dans cette zone ?"
+    },
+    {
+     "en": "Do I need a permit to work for this job?",
+     "fr": "J'ai besoin d'un permis de travail pour ce travail ?"
+    },
+    {
+     "en": "Yes, you can. No, you can't. Ask the supervisor first.",
+     "fr": "Oui, tu peux. Non, tu ne peux pas. Demande d'abord au superviseur."
+    }
+   ],
+   "listening": {
+    "rec": "briefing",
+    "focus": "Second time with this recording. Today, listen to paragraphs 3 and 4: the car park and the canteen.",
+    "q": [
+     {
+      "q": "Before 8.30 a.m., people use...",
+      "a": "the small car park on Brown Street.",
+      "x": [
+       "the church car park.",
+       "the canteen."
+      ],
+      "fr": "Avant 8 h 30, les gens utilisent..."
+     },
+     {
+      "q": "People have to leave the church car park...",
+      "a": "before 6 p.m.",
+      "x": [
+       "before 8.30 a.m.",
+       "after 6 p.m."
+      ],
+      "fr": "Les gens doivent quitter le parking de l'église..."
+     },
+     {
+      "q": "In the canteen, you can't pay with...",
+      "a": "cash.",
+      "x": [
+       "a smartphone.",
+       "a company ID card."
+      ],
+      "fr": "À la cantine, on ne peut pas payer avec..."
+     }
+    ],
+    "echo": [
+     {
+      "ref": "Paragraph 3, sentence 1",
+      "t": "Don't worry, we've found a solution."
+     },
+     {
+      "ref": "Paragraph 3, sentence 5, second part",
+      "t": "you have to leave before 6 p.m."
+     },
+     {
+      "ref": "Paragraph 4, sentence 2",
+      "t": "So, you can't use cash for payments any more."
+     }
+    ]
+   },
+   "shadow": {
+    "rec": "briefing",
+    "ref": "Paragraph 4, sentences 2 and 3",
+    "from": "So, you can't use cash"
+   },
+   "dictation": [
+    "You have to wear your PPE on deck.",
+    "You can't use your phone here.",
+    "Can I go into this area?"
+   ],
+   "pairs": [
+    {
+     "a": "permit",
+     "b": "permission",
+     "t": "→",
+     "x": [
+      "permanent",
+      "promise"
+     ],
+     "fr": "permit (un permis) → permission (la permission)"
+    },
+    {
+     "a": "have to",
+     "b": "must",
+     "t": "=",
+     "x": [
+      "can",
+      "want"
+     ],
+     "fr": "have to = must : devoir"
+    },
+    {
+     "a": "not allowed",
+     "b": "forbidden",
+     "t": "=",
+     "x": [
+      "free",
+      "finished"
+     ],
+     "fr": "not allowed = forbidden : interdit"
+    },
+    {
+     "a": "area",
+     "b": "zone",
+     "t": "=",
+     "x": [
+      "air",
+      "hour"
+     ],
+     "fr": "area = zone : la zone"
+    },
+    {
+     "a": "instruct",
+     "b": "instruction",
+     "t": "→",
+     "x": [
+      "instrument",
+      "instead"
+     ],
+     "fr": "instruct (donner une consigne) → instruction (une consigne)"
+    }
+   ],
+   "mistakes": [
+    {
+     "m": "m5",
+     "q": "Is there ___ briefing today? Yes, ___ briefing is at six.",
+     "a": "a / the",
+     "x": [
+      "the / a",
+      "a / a"
+     ]
+    },
+    {
+     "m": "m1",
+     "q": "You have to be on deck at six ___ the morning.",
+     "a": "in",
+     "x": [
+      "at",
+      "on"
+     ]
+    },
+    {
+     "m": "m4",
+     "q": "This pump is new. ___ is off now.",
+     "a": "It",
+     "x": [
+      "He",
+      "She"
+     ]
+    },
+    {
+     "m": "m6",
+     "q": "Choose the correct question.",
+     "a": "Who do you work with?",
+     "x": [
+      "Who you work with?",
+      "Who work you with?"
+     ]
+    }
+   ],
+   "speaking": {
+    "prompt": "Record 1 minute. Say 3 rules for the platform with You have to, You can't and Please. Then ask 2 questions with Can I.",
+    "fr": "Enregistre 1 minute. Dis 3 règles de la plateforme avec You have to, You can't et Please. Puis pose 2 questions avec Can I.",
+    "model": "You have to wear your PPE on deck. You can't use your phone here. Please use the handrail. Can I go into this area? Can I start the job now?",
+    "checks": [
+     "I said three rules.",
+     "I said can't clearly, with the t at the end.",
+     "I asked two questions with Can I."
+    ]
+   },
+   "hw": "Homework: go back to Step 2 and play paragraphs 3 and 4 one more time without the transcript. 2 minutes.",
+   "hwFr": "Pour la maison : reviens à l'étape 2 et réécoute les paragraphes 3 et 4 une fois, sans la transcription. 2 minutes."
+  },
+  {
+   "n": 4,
+   "title": "Can you say that again? Names, numbers, read back",
+   "theme": "Talking with the crew",
+   "why": "A multinational crew means many accents and a name, Gwénolé, that nobody can spell. In Leaving a message, Jane reads a phone number back, she gets it wrong, and Peter corrects her. This is the habit you need for every number and every instruction on the platform.",
+   "phrases": [
+    {
+     "en": "Sorry, can you say that again, please?",
+     "fr": "Désolé, tu peux répéter, s'il te plaît ?"
+    },
+    {
+     "en": "Can I read that back to you?",
+     "fr": "Je peux te le relire pour vérifier ?"
+    },
+    {
+     "en": "My name is Gwénolé. I spell it: G, W, E, N, O, L, E.",
+     "say": "My name is Gwénolé. I spell it: G. W. E. N. O. L. E.",
+     "fr": "Je m'appelle Gwénolé. Je l'épelle : G, W, E, N, O, L, E."
+    },
+    {
+     "en": "Is that fifteen or fifty?",
+     "fr": "C'est quinze ou cinquante ?"
+    },
+    {
+     "en": "Sorry, no. It's valve number nine.",
+     "fr": "Désolé, non. C'est la vanne numéro neuf."
+    },
+    {
+     "en": "OK, I understand. Thank you.",
+     "fr": "D'accord, je comprends. Merci."
+    }
+   ],
+   "listening": {
+    "rec": "message",
+    "focus": "First time with this recording. Today, listen to lines 1 to 9: the phone number.",
+    "q": [
+     {
+      "q": "Where is Maria Fernandez?",
+      "a": "On her lunch break.",
+      "x": [
+       "In a meeting.",
+       "On holiday."
+      ],
+      "fr": "Où est Maria Fernandez ?"
+     },
+     {
+      "q": "Who calls?",
+      "a": "Peter Griffin.",
+      "x": [
+       "Jane Solomon.",
+       "Maria Fernandez."
+      ],
+      "fr": "Qui appelle ?"
+     },
+     {
+      "q": "Jane reads the phone number back. Is it correct the first time?",
+      "a": "No. Peter corrects it.",
+      "x": [
+       "Yes, it is correct.",
+       "She does not read it back."
+      ],
+      "fr": "Jane relit le numéro de téléphone. Est-il correct la première fois ?"
+     }
+    ],
+    "echo": [
+     {
+      "ref": "Line 3, second sentence",
+      "t": "She's not in the office at the moment."
+     },
+     {
+      "ref": "Line 4, first question",
+      "t": "Could you take a message, please?"
+     },
+     {
+      "ref": "Line 5",
+      "t": "Sure. Could you give me your number?"
+     }
+    ]
+   },
+   "shadow": {
+    "rec": "message",
+    "ref": "Lines 4 to 9",
+    "from": "Oh. Could you take a message"
+   },
+   "dictation": [
+    "Can you say that again, please?",
+    "Can I read that back to you?",
+    "It's valve number nine."
+   ],
+   "pairs": [
+    {
+     "a": "repeat",
+     "b": "say again",
+     "t": "=",
+     "x": [
+      "say goodbye",
+      "speak fast"
+     ],
+     "fr": "repeat = say again : répéter"
+    },
+    {
+     "a": "spell",
+     "b": "spelling",
+     "t": "→",
+     "x": [
+      "smell",
+      "spill"
+     ],
+     "fr": "spell (épeler) → spelling (l'orthographe)"
+    },
+    {
+     "a": "call",
+     "b": "phone",
+     "t": "=",
+     "x": [
+      "cold",
+      "close"
+     ],
+     "fr": "call = phone : appeler, téléphoner"
+    },
+    {
+     "a": "correct",
+     "b": "right",
+     "t": "=",
+     "x": [
+      "wrong",
+      "late"
+     ],
+     "fr": "correct = right : correct, juste"
+    },
+    {
+     "a": "check",
+     "b": "verify",
+     "t": "=",
+     "x": [
+      "change",
+      "choose"
+     ],
+     "fr": "check = verify : vérifier"
+    }
+   ],
+   "mistakes": [
+    {
+     "m": "m3",
+     "q": "He speaks English very ___ .",
+     "a": "well",
+     "x": [
+      "good",
+      "nice"
+     ]
+    },
+    {
+     "m": "m6",
+     "q": "Your crew mate went to Lyon. Ask him:",
+     "a": "Who did you go with?",
+     "x": [
+      "With who did you went?",
+      "Who you went with?"
+     ]
+    },
+    {
+     "m": "m2",
+     "q": "My first day on the platform? ___",
+     "a": "I really enjoyed it.",
+     "x": [
+      "I have much enjoy it.",
+      "I much enjoyed."
+     ]
+    },
+    {
+     "m": "m7",
+     "q": "I think about my family and I ___ nostalgic.",
+     "a": "feel",
+     "x": [
+      "have",
+      "do"
+     ]
+    },
+    {
+     "m": "m8",
+     "q": "Could you send me ___ ?",
+     "a": "an updated invite",
+     "x": [
+      "a updated invite",
+      "a update invite"
+     ]
+    }
+   ],
+   "speaking": {
+    "prompt": "Record 1 minute. A crew mate says a number too fast. Stop him politely, read the number back, then spell your name for him.",
+    "fr": "Enregistre 1 minute. Un collègue dit un numéro trop vite. Arrête-le poliment, relis-lui le numéro, puis épelle ton prénom.",
+    "model": "Sorry, can you say that again, please? Can I read that back to you? Valve number nine. Is that correct? My name is Gwénolé. I spell it: G, W, E, N, O, L, E.",
+    "checks": [
+     "I spelled my name with English letters: G like jee, E like ee.",
+     "I read one number back.",
+     "I said please."
+    ]
+   },
+   "hw": "Homework: go back to Step 3 and shadow lines 6 to 9 two more times. Say the numbers with Peter and Jane. 2 minutes.",
+   "hwFr": "Pour la maison : reviens à l'étape 3 et refais le shadowing des lignes 6 à 9, deux fois. Dis les chiffres avec Peter et Jane. 2 minutes."
+  },
+  {
+   "n": 5,
+   "title": "It is down: report a fault",
+   "theme": "Reporting a fault",
+   "why": "In class you said he is off for a machine. In English a machine is it: it is down, it is off. Today you build fault reports in the present simple. In the recording, Peter leaves a clear message: who he is, what it is about, what he needs. A fault report has the same order.",
+   "phrases": [
+    {
+     "en": "The pump is down.",
+     "fr": "La pompe est en panne."
+    },
+    {
+     "en": "It is off. It does not start.",
+     "fr": "Elle est éteinte. Elle ne démarre pas."
+    },
+    {
+     "en": "There is a leak near the valve.",
+     "fr": "Il y a une fuite près de la vanne."
+    },
+    {
+     "en": "The alarm does not work.",
+     "fr": "L'alarme ne marche pas."
+    },
+    {
+     "en": "I need to report a fault.",
+     "fr": "Je dois signaler une panne."
+    },
+    {
+     "en": "Can you tell the supervisor, please?",
+     "fr": "Tu peux prévenir le superviseur, s'il te plaît ?"
+    }
+   ],
+   "listening": {
+    "rec": "message",
+    "focus": "Second time with this recording. Today, listen to lines 10 to 21: the message.",
+    "q": [
+     {
+      "q": "Peter's message is about...",
+      "a": "the PXO project.",
+      "x": [
+       "a new phone.",
+       "a lunch break."
+      ],
+      "fr": "Le message de Peter concerne..."
+     },
+     {
+      "q": "What does Peter need?",
+      "a": "The new project figures.",
+      "x": [
+       "A new email address.",
+       "A meeting room."
+      ],
+      "fr": "De quoi Peter a-t-il besoin ?"
+     },
+     {
+      "q": "What does Jane do with the email address?",
+      "a": "She reads it back.",
+      "x": [
+       "She forgets it.",
+       "She sends an email."
+      ],
+      "fr": "Que fait Jane avec l'adresse e-mail ?"
+     }
+    ],
+    "echo": [
+     {
+      "ref": "Line 10, second sentence, first part",
+      "t": "Please ask her to call me back"
+     },
+     {
+      "ref": "Line 15",
+      "t": "Can I read that back to you?"
+     },
+     {
+      "ref": "Line 19",
+      "t": "OK. I'll tell her you called."
+     }
+    ]
+   },
+   "shadow": {
+    "rec": "message",
+    "ref": "Lines 10 and 11",
+    "from": "Yes. Please ask her"
+   },
+   "dictation": [
+    "The pump is down.",
+    "It does not start.",
+    "There is a leak near the valve."
+   ],
+   "pairs": [
+    {
+     "a": "down",
+     "b": "not working",
+     "t": "=",
+     "x": [
+      "not here",
+      "on deck"
+     ],
+     "fr": "down = not working : en panne"
+    },
+    {
+     "a": "break",
+     "b": "broken",
+     "t": "→",
+     "x": [
+      "brake",
+      "bring"
+     ],
+     "fr": "break (casser) → broken (cassé)"
+    },
+    {
+     "a": "fault",
+     "b": "problem",
+     "t": "=",
+     "x": [
+      "floor",
+      "answer"
+     ],
+     "fr": "fault = problem : la panne, le défaut"
+    },
+    {
+     "a": "repair",
+     "b": "fix",
+     "t": "=",
+     "x": [
+      "report",
+      "find"
+     ],
+     "fr": "repair = fix : réparer"
+    },
+    {
+     "a": "switch off",
+     "b": "turn off",
+     "t": "=",
+     "x": [
+      "turn on",
+      "take off"
+     ],
+     "fr": "switch off = turn off : éteindre"
+    }
+   ],
+   "mistakes": [
+    {
+     "m": "m4",
+     "q": "The generator is down. ___ does not start.",
+     "a": "It",
+     "x": [
+      "He",
+      "She"
+     ]
+    },
+    {
+     "m": "m5",
+     "q": "I see ___ leak on deck. ___ leak is near the pump.",
+     "a": "a / The",
+     "x": [
+      "the / A",
+      "a / A"
+     ]
+    },
+    {
+     "m": "m1",
+     "q": "The pump stops every day ___ the morning.",
+     "a": "in",
+     "x": [
+      "at",
+      "on"
+     ]
+    },
+    {
+     "m": "m3",
+     "q": "The alarm does not work ___ .",
+     "a": "well",
+     "x": [
+      "good",
+      "nice"
+     ]
+    }
+   ],
+   "speaking": {
+    "prompt": "Record 1 minute. Call the supervisor. Say who you are, what is down, where it is, and what you need.",
+    "fr": "Enregistre 1 minute. Appelle le superviseur. Dis qui tu es, ce qui est en panne, où c'est, et ce dont tu as besoin.",
+    "model": "Hello, this is Gwénolé. I need to report a fault. The pump on deck is down. It does not start. There is a leak near the valve. Can you send someone, please?",
+    "checks": [
+     "I said it for the machine, not he.",
+     "I said where the fault is.",
+     "I asked for help with Can you."
+    ]
+   },
+   "hw": "Homework: go back to Step 6 and say the four correct sentences aloud two times. 2 minutes.",
+   "hwFr": "Pour la maison : reviens à l'étape 6 et dis les quatre phrases correctes à voix haute, deux fois. 2 minutes."
+  },
+  {
+   "n": 6,
+   "title": "Your story: the weekend in Lyon",
+   "theme": "Past-tense stories",
+   "why": "Crews talk about home at meal times. Your Lyon story from the cahier of 2 December is ready: went, visited, had, enjoyed. Today you tell it without the page so it becomes automatic. You need these same past verbs on Day 9 for a fault report.",
+   "phrases": [
+    {
+     "en": "Last weekend I went to Lyon.",
+     "fr": "Le week-end dernier, je suis allé à Lyon."
+    },
+    {
+     "en": "I visited two museums.",
+     "fr": "J'ai visité deux musées."
+    },
+    {
+     "en": "There was the real Batmobile.",
+     "fr": "Il y avait la vraie Batmobile."
+    },
+    {
+     "en": "We had a traditional meal in a bouchon.",
+     "fr": "Nous avons pris un repas traditionnel dans un bouchon."
+    },
+    {
+     "en": "I really enjoyed it.",
+     "fr": "J'ai beaucoup aimé."
+    },
+    {
+     "en": "Today I feel nostalgic.",
+     "fr": "Aujourd'hui, je ressens de la nostalgie."
+    }
+   ],
+   "listening": {
+    "rec": "series",
+    "focus": "You know this recording. Today, listen to lines 13 to 21: the end.",
+    "q": [
+     {
+      "q": "What did the man not like about this series?",
+      "a": "It was shorter: seven episodes instead of ten.",
+      "x": [
+       "The dragon.",
+       "The books."
+      ],
+      "fr": "Qu'est-ce que l'homme n'a pas aimé dans cette saison ?"
+     },
+     {
+      "q": "Who is the woman's favourite character now?",
+      "a": "Cersei.",
+      "x": [
+       "Tyrion.",
+       "Jaime."
+      ],
+      "fr": "Quel est le personnage préféré de la femme maintenant ?"
+     },
+     {
+      "q": "Why does she like this character?",
+      "a": "She is unpredictable.",
+      "x": [
+       "She becomes a good person.",
+       "She has a happy ending."
+      ],
+      "fr": "Pourquoi aime-t-elle ce personnage ?"
+     }
+    ],
+    "echo": [
+     {
+      "ref": "Line 13, end of the second sentence",
+      "t": "it was shorter than the others"
+     },
+     {
+      "ref": "Line 17",
+      "t": "So, is Tyrion still your favourite character?"
+     },
+     {
+      "ref": "Line 21, second sentence",
+      "t": "You don't have to like a character for them to be your favourite!"
+     }
+    ]
+   },
+   "shadow": {
+    "rec": "series",
+    "ref": "Lines 17 to 19",
+    "from": "So, is Tyrion still"
+   },
+   "dictation": [
+    "Last weekend I went to Lyon.",
+    "I visited two museums.",
+    "We had a traditional meal."
+   ],
+   "pairs": [
+    {
+     "a": "film",
+     "b": "movie",
+     "t": "=",
+     "x": [
+      "museum",
+      "model"
+     ],
+     "fr": "film (UK) = movie (US) : un film"
+    },
+    {
+     "a": "tradition",
+     "b": "traditional",
+     "t": "→",
+     "x": [
+      "translation",
+      "train"
+     ],
+     "fr": "tradition → traditional (traditionnel)"
+    },
+    {
+     "a": "nostalgia",
+     "b": "nostalgic",
+     "t": "→",
+     "x": [
+      "national",
+      "nose"
+     ],
+     "fr": "nostalgia (la nostalgie) → nostalgic (nostalgique)"
+    },
+    {
+     "a": "enjoy",
+     "b": "like a lot",
+     "t": "=",
+     "x": [
+      "join",
+      "try"
+     ],
+     "fr": "enjoy = like a lot : beaucoup aimer"
+    },
+    {
+     "a": "visit",
+     "b": "visitor",
+     "t": "→",
+     "x": [
+      "vision",
+      "video"
+     ],
+     "fr": "visit (visiter) → visitor (un visiteur)"
+    }
+   ],
+   "mistakes": [
+    {
+     "m": "m2",
+     "q": "Lyon was great. I ___ it.",
+     "a": "really enjoyed",
+     "x": [
+      "have much enjoy",
+      "much enjoyed"
+     ]
+    },
+    {
+     "m": "m6",
+     "q": "Your crew mate went to Lyon too. Ask him:",
+     "a": "Who did you go with?",
+     "x": [
+      "With who you went?",
+      "Who did you went with?"
+     ]
+    },
+    {
+     "m": "m7",
+     "q": "I saw the real Batmobile and I ___ nostalgic.",
+     "a": "felt",
+     "x": [
+      "had",
+      "was feel"
+     ]
+    },
+    {
+     "m": "m1",
+     "q": "We visited the film museum ___ the morning.",
+     "a": "in",
+     "x": [
+      "at",
+      "on"
+     ]
+    },
+    {
+     "m": "m10",
+     "q": "___ is coming to the football match.",
+     "a": "Everyone",
+     "x": [
+      "Every one",
+      "Everyones"
+     ]
+    },
+    {
+     "m": "m11",
+     "q": "My ___ is at six tomorrow morning.",
+     "a": "flight",
+     "x": [
+      "fly",
+      "flying"
+     ]
+    },
+    {
+     "m": "m12",
+     "q": "Yesterday I ___ the pump before I left.",
+     "a": "checked",
+     "x": [
+      "check",
+      "will check"
+     ]
+    }
+   ],
+   "speaking": {
+    "prompt": "Record 1 to 2 minutes. A crew mate asks: What did you do on your last weekend at home? Tell the Lyon story. Do not read.",
+    "fr": "Enregistre 1 à 2 minutes. Un collègue te demande ce que tu as fait pendant ton dernier week-end à la maison. Raconte Lyon. Ne lis pas.",
+    "model": "I went to Lyon. I visited two museums: a museum of illusions and a film museum. There was the real Batmobile. We had a traditional meal in a bouchon. I really enjoyed it. Today I feel nostalgic.",
+    "checks": [
+     "I used went, visited and had.",
+     "I said: I really enjoyed it.",
+     "I spoke for one minute without French."
+    ]
+   },
+   "hw": "Homework: go back to Step 7 and tell the Lyon story one more time, to a mirror. 2 minutes.",
+   "hwFr": "Pour la maison : reviens à l'étape 7 et raconte Lyon encore une fois, devant un miroir. 2 minutes."
+  },
+  {
+   "n": 7,
+   "title": "Warnings and alarms",
+   "theme": "Safety rules",
+   "why": "A warning is short, and you have no time to translate from French. Today you train short orders: Stop, Be careful, Go to the muster point. The briefing gives you the same grammar in real speech: It will be closed, and Don't worry.",
+   "phrases": [
+    {
+     "en": "Stop! Do not touch that.",
+     "fr": "Stop ! Ne touche pas à ça."
+    },
+    {
+     "en": "Be careful. The deck is wet.",
+     "fr": "Fais attention. Le pont est mouillé."
+    },
+    {
+     "en": "This area is closed. Do not enter.",
+     "fr": "Cette zone est fermée. N'entre pas."
+    },
+    {
+     "en": "When you hear the alarm, go to the muster point.",
+     "fr": "Quand tu entends l'alarme, va au point de rassemblement."
+    },
+    {
+     "en": "This is a drill.",
+     "fr": "C'est un exercice."
+    },
+    {
+     "en": "Are you OK?",
+     "fr": "Tu vas bien ?"
+    }
+   ],
+   "listening": {
+    "rec": "briefing",
+    "focus": "Third time with this recording. Today, listen to paragraphs 2 and 3: what is closed, and where people go.",
+    "q": [
+     {
+      "q": "What is closed next month?",
+      "a": "The staff car park.",
+      "x": [
+       "The canteen.",
+       "The office."
+      ],
+      "fr": "Qu'est-ce qui est fermé le mois prochain ?"
+     },
+     {
+      "q": "The church car park is...",
+      "a": "a five-minute walk away.",
+      "x": [
+       "one hour away.",
+       "closed in the morning."
+      ],
+      "fr": "Le parking de l'église est..."
+     },
+     {
+      "q": "After 8.30 a.m., people should go...",
+      "a": "directly to the church car park.",
+      "x": [
+       "to Brown Street.",
+       "home."
+      ],
+      "fr": "Après 8 h 30, les gens doivent aller..."
+     }
+    ],
+    "echo": [
+     {
+      "ref": "Paragraph 2, sentence 3",
+      "t": "It will be closed during that time."
+     },
+     {
+      "ref": "Paragraph 3, sentence 1",
+      "t": "Don't worry, we've found a solution."
+     },
+     {
+      "ref": "Paragraph 3, sentence 4",
+      "t": "It's only a five-minute walk away."
+     }
+    ]
+   },
+   "shadow": {
+    "rec": "briefing",
+    "ref": "Paragraph 2, sentences 1 to 3",
+    "from": "I have two more quick points."
+   },
+   "dictation": [
+    "This area is closed.",
+    "Do not touch that.",
+    "Go to the muster point."
+   ],
+   "pairs": [
+    {
+     "a": "warn",
+     "b": "warning",
+     "t": "→",
+     "x": [
+      "warm",
+      "worker"
+     ],
+     "fr": "warn (avertir) → warning (un avertissement)"
+    },
+    {
+     "a": "danger",
+     "b": "dangerous",
+     "t": "→",
+     "x": [
+      "damage",
+      "daughter"
+     ],
+     "fr": "danger → dangerous (dangereux)"
+    },
+    {
+     "a": "Be careful!",
+     "b": "Watch out!",
+     "t": "=",
+     "x": [
+      "Come in!",
+      "Sit down!"
+     ],
+     "fr": "Be careful! = Watch out! : Attention !"
+    },
+    {
+     "a": "closed",
+     "b": "shut",
+     "t": "=",
+     "x": [
+      "open",
+      "clean"
+     ],
+     "fr": "closed = shut : fermé"
+    },
+    {
+     "a": "enter",
+     "b": "go in",
+     "t": "=",
+     "x": [
+      "go out",
+      "go up"
+     ],
+     "fr": "enter = go in : entrer"
+    }
+   ],
+   "mistakes": [
+    {
+     "m": "m5",
+     "q": "When you hear the alarm, go to ___ muster point.",
+     "a": "the",
+     "x": [
+      "a",
+      "(no word)"
+     ]
+    },
+    {
+     "m": "m4",
+     "q": "The alarm? ___ is off.",
+     "a": "It",
+     "x": [
+      "He",
+      "She"
+     ]
+    },
+    {
+     "m": "m3",
+     "q": "Can you hear the alarm ___ ?",
+     "a": "well",
+     "x": [
+      "good",
+      "nice"
+     ]
+    },
+    {
+     "m": "m6",
+     "q": "Choose the correct question.",
+     "a": "Who do you work with today?",
+     "x": [
+      "Who you work with today?",
+      "Who do you work today with?"
+     ]
+    }
+   ],
+   "speaking": {
+    "prompt": "Record 1 minute. You see a wet deck and a closed area. Warn two crew mates. Then say what to do when the alarm sounds.",
+    "fr": "Enregistre 1 minute. Tu vois un pont mouillé et une zone fermée. Préviens deux collègues. Puis dis quoi faire quand l'alarme sonne.",
+    "model": "Stop! Be careful. The deck is wet. This area is closed. Do not enter. When you hear the alarm, go to the muster point.",
+    "checks": [
+     "I said the warnings loud and clear.",
+     "I said the muster point, with the.",
+     "I did not translate from French."
+    ]
+   },
+   "hw": "Homework: go back to Step 1 and say the 6 warnings loud, two times. 2 minutes.",
+   "hwFr": "Pour la maison : reviens à l'étape 1 et dis les 6 avertissements à voix forte, deux fois. 2 minutes."
+  },
+  {
+   "n": 8,
+   "title": "Could we change the time? Polite requests",
+   "theme": "Instructions and permissions",
+   "why": "Your recorded mistake, a meeting or the meeting, is in line 1 of this recording: the meeting next Tuesday. Lucy also asks politely to move a time. On a platform you ask the same thing for a shift, a break or a toolbox talk.",
+   "phrases": [
+    {
+     "en": "Do you have a minute?",
+     "fr": "Tu as une minute ?"
+    },
+    {
+     "en": "Would it be possible to change my shift?",
+     "fr": "Est-ce que ce serait possible de changer mon poste ?"
+    },
+    {
+     "en": "Could we start the job at nine?",
+     "fr": "On pourrait commencer le travail à neuf heures ?"
+    },
+    {
+     "en": "Can I take my break now?",
+     "fr": "Je peux prendre ma pause maintenant ?"
+    },
+    {
+     "en": "No problem. Sorry, that is not possible today.",
+     "fr": "Pas de problème. Désolé, ce n'est pas possible aujourd'hui."
+    },
+    {
+     "en": "What time is the toolbox talk?",
+     "fr": "À quelle heure est le toolbox talk (le point sécurité avant le travail) ?"
+    }
+   ],
+   "listening": {
+    "rec": "meeting",
+    "focus": "First time with this recording. Today, listen to lines 1 to 7: the new time.",
+    "q": [
+     {
+      "q": "At the start, when is the meeting?",
+      "a": "Next Tuesday at 11.",
+      "x": [
+       "Next Monday at 9.",
+       "Today at 12."
+      ],
+      "fr": "Au début, quand est la réunion ?"
+     },
+     {
+      "q": "What does Lucy want?",
+      "a": "To move the meeting.",
+      "x": [
+       "To cancel the meeting.",
+       "To miss the meeting."
+      ],
+      "fr": "Que veut Lucy ?"
+     },
+     {
+      "q": "What is the new time?",
+      "a": "9 o'clock.",
+      "x": [
+       "1 p.m.",
+       "12 o'clock."
+      ],
+      "fr": "Quelle est la nouvelle heure ?"
+     }
+    ],
+    "echo": [
+     {
+      "ref": "Line 1, question",
+      "t": "Do you have a minute to talk about the meeting next Tuesday?"
+     },
+     {
+      "ref": "Line 3, last sentence",
+      "t": "Would it be possible to move it?"
+     },
+     {
+      "ref": "Line 5, first sentence",
+      "t": "Could we make it 9 o'clock?"
+     }
+    ]
+   },
+   "shadow": {
+    "rec": "meeting",
+    "ref": "Lines 1 to 3",
+    "from": "Hi, Anna. Do you have a minute"
+   },
+   "dictation": [
+    "Do you have a minute?",
+    "Could we start the job at nine?",
+    "What time is the toolbox talk?"
+   ],
+   "pairs": [
+    {
+     "a": "move (a time)",
+     "b": "change",
+     "t": "=",
+     "x": [
+      "keep",
+      "miss"
+     ],
+     "fr": "move = change : déplacer, changer (une heure)"
+    },
+    {
+     "a": "possible",
+     "b": "impossible",
+     "t": "→",
+     "x": [
+      "positive",
+      "popular"
+     ],
+     "fr": "possible → impossible"
+    },
+    {
+     "a": "postpone",
+     "b": "move to later",
+     "t": "=",
+     "x": [
+      "move to earlier",
+      "cancel"
+     ],
+     "fr": "postpone = move to later : reporter à plus tard"
+    },
+    {
+     "a": "meet",
+     "b": "meeting",
+     "t": "→",
+     "x": [
+      "meat",
+      "metre"
+     ],
+     "fr": "meet (se réunir) → meeting (une réunion)"
+    },
+    {
+     "a": "confirm",
+     "b": "confirmation",
+     "t": "→",
+     "x": [
+      "conversation",
+      "competition"
+     ],
+     "fr": "confirm (confirmer) → confirmation"
+    }
+   ],
+   "mistakes": [
+    {
+     "m": "m5",
+     "q": "Do you have a minute to talk about ___ meeting next Tuesday?",
+     "a": "the",
+     "x": [
+      "a",
+      "(no word)"
+     ]
+    },
+    {
+     "m": "m5",
+     "q": "There is ___ meeting today, but I do not know the time.",
+     "a": "a",
+     "x": [
+      "the",
+      "(no word)"
+     ]
+    },
+    {
+     "m": "m1",
+     "q": "The toolbox talk is ___ the morning, at six.",
+     "a": "in",
+     "x": [
+      "at",
+      "on"
+     ]
+    },
+    {
+     "m": "m2",
+     "q": "Thank you for the safety training. I ___ it.",
+     "a": "really enjoyed",
+     "x": [
+      "have much enjoy",
+      "much enjoyed"
+     ]
+    }
+   ],
+   "speaking": {
+    "prompt": "Record 1 minute. Ask your supervisor to change the time of your shift on Tuesday. Say why in one sentence. Be polite.",
+    "fr": "Enregistre 1 minute. Demande à ton superviseur de changer l'heure de ton poste mardi. Dis pourquoi en une phrase. Sois poli.",
+    "model": "Do you have a minute? I have a small problem with my shift on Tuesday. Would it be possible to change it? Could I start at nine? Thank you. That really helps me.",
+    "checks": [
+     "I started with: Do you have a minute?",
+     "I used Could or Would it be possible.",
+     "I said the reason in one short sentence."
+    ]
+   },
+   "hw": "Homework: go back to Step 3 and shadow lines 1 to 3 two more times. 2 minutes.",
+   "hwFr": "Pour la maison : reviens à l'étape 3 et refais le shadowing des lignes 1 à 3, deux fois. 2 minutes."
+  },
+  {
+   "n": 9,
+   "title": "I saw a leak: report in the past",
+   "theme": "Reporting a fault",
+   "why": "A real fault report is in the past: I saw, I stopped, I told. You know the past from your Lyon story on Day 6. Today you move the same verbs to the platform. You listen to the whole of Leaving a message to copy the order of a clear message.",
+   "phrases": [
+    {
+     "en": "At six in the morning, I saw a leak on deck.",
+     "fr": "À six heures du matin, j'ai vu une fuite sur le pont."
+    },
+    {
+     "en": "The pump was down.",
+     "fr": "La pompe était en panne."
+    },
+    {
+     "en": "I stopped the job.",
+     "fr": "J'ai arrêté le travail."
+    },
+    {
+     "en": "I told the supervisor.",
+     "fr": "J'ai prévenu le superviseur."
+    },
+    {
+     "en": "Nobody was hurt.",
+     "fr": "Personne n'a été blessé."
+    },
+    {
+     "en": "The team fixed it in the afternoon.",
+     "fr": "L'équipe l'a réparée l'après-midi."
+    }
+   ],
+   "listening": {
+    "rec": "message",
+    "focus": "Third time with this recording. Today, listen to the whole call and the order of the message.",
+    "q": [
+     {
+      "q": "How does Jane answer the phone?",
+      "a": "She says the department and her name.",
+      "x": [
+       "She says only hello.",
+       "She says her phone number."
+      ],
+      "fr": "Comment Jane répond-elle au téléphone ?"
+     },
+     {
+      "q": "What does Peter ask Jane to tell Maria?",
+      "a": "To call him back.",
+      "x": [
+       "To come to his office.",
+       "To send a letter."
+      ],
+      "fr": "Qu'est-ce que Peter demande à Jane de dire à Maria ?"
+     },
+     {
+      "q": "Why does Peter give his email address too?",
+      "a": "Maybe he is in a meeting when she calls back.",
+      "x": [
+       "His phone is down.",
+       "He has no phone."
+      ],
+      "fr": "Pourquoi Peter donne-t-il aussi son adresse e-mail ?"
+     }
+    ],
+    "echo": [
+     {
+      "ref": "Line 5",
+      "t": "Sure. Could you give me your number?"
+     },
+     {
+      "ref": "Line 10, second sentence, first part",
+      "t": "Please ask her to call me back"
+     },
+     {
+      "ref": "Line 19",
+      "t": "OK. I'll tell her you called."
+     }
+    ]
+   },
+   "shadow": {
+    "rec": "message",
+    "ref": "Lines 1 to 5",
+    "from": "Hello, this is the sales department."
+   },
+   "dictation": [
+    "I saw a leak on deck.",
+    "I stopped the job.",
+    "I told the supervisor."
+   ],
+   "pairs": [
+    {
+     "a": "tell",
+     "b": "inform",
+     "t": "=",
+     "x": [
+      "ask",
+      "forget"
+     ],
+     "fr": "tell = inform : prévenir, informer"
+    },
+    {
+     "a": "hurt",
+     "b": "injured",
+     "t": "=",
+     "x": [
+      "happy",
+      "hungry"
+     ],
+     "fr": "hurt = injured : blessé"
+    },
+    {
+     "a": "stop (a machine)",
+     "b": "shut down",
+     "t": "=",
+     "x": [
+      "start up",
+      "speed up"
+     ],
+     "fr": "stop = shut down : arrêter (une machine)"
+    },
+    {
+     "a": "leak",
+     "b": "leaking",
+     "t": "→",
+     "x": [
+      "looking",
+      "locking"
+     ],
+     "fr": "leak (une fuite, fuir) → leaking (qui fuit)"
+    },
+    {
+     "a": "supervise",
+     "b": "supervisor",
+     "t": "→",
+     "x": [
+      "supermarket",
+      "surprise"
+     ],
+     "fr": "supervise (superviser) → supervisor (le superviseur)"
+    }
+   ],
+   "mistakes": [
+    {
+     "m": "m4",
+     "q": "I checked the pump. ___ was down.",
+     "a": "It",
+     "x": [
+      "He",
+      "She"
+     ]
+    },
+    {
+     "m": "m1",
+     "q": "I saw the leak at six ___ the morning.",
+     "a": "in",
+     "x": [
+      "at",
+      "on"
+     ]
+    },
+    {
+     "m": "m6",
+     "q": "You told someone about the leak. The supervisor asks:",
+     "a": "Who did you talk to?",
+     "x": [
+      "To who did you talked?",
+      "Who you talked to?"
+     ]
+    },
+    {
+     "m": "m2",
+     "q": "The safety training was very good. I ___ it.",
+     "a": "really enjoyed",
+     "x": [
+      "have much enjoy",
+      "enjoyed much"
+     ]
+    }
+   ],
+   "speaking": {
+    "prompt": "Record 1 to 2 minutes. Tell your supervisor about a fault this morning: when, where, what you saw, what you did.",
+    "fr": "Enregistre 1 à 2 minutes. Raconte à ton superviseur une panne de ce matin : quand, où, ce que tu as vu, ce que tu as fait.",
+    "model": "At six in the morning, I saw a leak on deck, near the pump. The pump was down. I stopped the job and I told the supervisor. Nobody was hurt. The team fixed it in the afternoon.",
+    "checks": [
+     "I used saw, stopped and told.",
+     "I said: in the morning.",
+     "I said it for the pump."
+    ]
+   },
+   "hw": "Homework: go back to Step 4 and do the dictation one more time. 3 minutes.",
+   "hwFr": "Pour la maison : reviens à l'étape 4 et refais la dictée une fois. 3 minutes."
+  },
+  {
+   "n": 10,
+   "title": "Talk at meal time: series, opinions, questions",
+   "theme": "The series",
+   "why": "Getting by with a multinational crew is also small talk. You can already talk about a series, from your cahier of 2 December. Today you ask the questions, because asking is harder than answering when you translate from French: Did you see it? Who did you go with?",
+   "phrases": [
+    {
+     "en": "Did you see the last episode?",
+     "fr": "Tu as vu le dernier épisode ?"
+    },
+    {
+     "en": "What did you do on your days off?",
+     "fr": "Qu'est-ce que tu as fait pendant tes jours de repos ?"
+    },
+    {
+     "en": "Who did you go with?",
+     "fr": "Avec qui es-tu parti ?"
+    },
+    {
+     "en": "What is your favourite series?",
+     "fr": "Quelle est ta série préférée ?"
+    },
+    {
+     "en": "It was the best episode.",
+     "fr": "C'était le meilleur épisode."
+    },
+    {
+     "en": "I liked it, but it was a bit predictable.",
+     "fr": "J'ai aimé, mais c'était un peu prévisible."
+    }
+   ],
+   "listening": {
+    "rec": "series",
+    "focus": "You know this recording. Today, listen to the whole chat, at natural speed.",
+    "q": [
+     {
+      "q": "The woman says this series is...",
+      "a": "more predictable than before.",
+      "x": [
+       "better than the others.",
+       "too long."
+      ],
+      "fr": "La femme dit que cette saison est..."
+     },
+     {
+      "q": "How many episodes are in this series?",
+      "a": "Seven.",
+      "x": [
+       "Ten.",
+       "Twelve."
+      ],
+      "fr": "Combien d'épisodes y a-t-il dans cette saison ?"
+     },
+     {
+      "q": "The man says: you don't have to ___ a character for them to be your favourite.",
+      "a": "like",
+      "x": [
+       "know",
+       "see"
+      ],
+      "fr": "L'homme dit : pas besoin de ___ un personnage pour qu'il soit ton préféré."
+     }
+    ],
+    "echo": [
+     {
+      "ref": "Line 1",
+      "t": "So, did you see the final episode last night?"
+     },
+     {
+      "ref": "Line 4",
+      "t": "It was by far the best episode, definitely."
+     },
+     {
+      "ref": "Line 8, second part",
+      "t": "it's a lot more predictable than it used to be"
+     }
+    ]
+   },
+   "shadow": {
+    "rec": "series",
+    "ref": "Lines 1 to 5",
+    "from": "So, did you see"
+   },
+   "dictation": [
+    "Did you see the last episode?",
+    "Who did you go with?",
+    "What did you do on your days off?"
+   ],
+   "pairs": [
+    {
+     "a": "predict",
+     "b": "predictable",
+     "t": "→",
+     "x": [
+      "practical",
+      "president"
+     ],
+     "fr": "predict (prévoir) → predictable (prévisible)"
+    },
+    {
+     "a": "final",
+     "b": "last",
+     "t": "=",
+     "x": [
+      "first",
+      "fine"
+     ],
+     "fr": "final = last : dernier"
+    },
+    {
+     "a": "surprise",
+     "b": "surprising",
+     "t": "→",
+     "x": [
+      "supervising",
+      "suppose"
+     ],
+     "fr": "surprise → surprising (surprenant)"
+    },
+    {
+     "a": "amazing",
+     "b": "very good",
+     "t": "=",
+     "x": [
+      "very bad",
+      "very long"
+     ],
+     "fr": "amazing = very good : génial"
+    },
+    {
+     "a": "favourite",
+     "b": "the one I like best",
+     "t": "=",
+     "x": [
+      "the one I see first",
+      "the one I forget"
+     ],
+     "fr": "favourite = the one I like best : préféré"
+    }
+   ],
+   "mistakes": [
+    {
+     "m": "m2",
+     "q": "The final episode? ___",
+     "a": "I really enjoyed it.",
+     "x": [
+      "I have much enjoy it.",
+      "I much enjoyed."
+     ]
+    },
+    {
+     "m": "m6",
+     "q": "Your crew mate went to the cinema. Ask him:",
+     "a": "Who did you go with?",
+     "x": [
+      "With who did you went?",
+      "Who did you went with?"
+     ]
+    },
+    {
+     "m": "m7",
+     "q": "Old films from my childhood: I ___ nostalgic.",
+     "a": "feel",
+     "x": [
+      "have",
+      "do"
+     ]
+    },
+    {
+     "m": "m3",
+     "q": "The actors play ___ .",
+     "a": "well",
+     "x": [
+      "good",
+      "nice"
+     ]
+    }
+   ],
+   "speaking": {
+    "prompt": "Record 2 minutes. Play two people at meal time: ask 3 questions with did, then answer about your favourite series.",
+    "fr": "Enregistre 2 minutes. Joue deux personnes à table : pose 3 questions avec did, puis réponds sur ta série préférée.",
+    "model": "Did you see the last episode? Who did you watch it with? What did you think? My favourite series is... My favourite character is... because... I really enjoyed the last season.",
+    "checks": [
+     "I asked three questions with did + base verb.",
+     "I put with at the end of the question.",
+     "I gave one opinion with because."
+    ]
+   },
+   "hw": "Homework: go back to Step 2 and play the recording one time without the transcript. 3 minutes.",
+   "hwFr": "Pour la maison : reviens à l'étape 2 et réécoute l'enregistrement une fois, sans la transcription. 3 minutes."
+  },
+  {
+   "n": 11,
+   "title": "Your handover: a short briefing",
+   "theme": "Instructions and permissions",
+   "why": "Each shift tells the next shift what happened. The speaker in A morning briefing shows you the shape: say hello, give your points, ask for questions. Today you give your own briefing, with your fault sentences from Day 5 and Day 9 and your rules from Day 3.",
+   "phrases": [
+    {
+     "en": "Hi, everyone. I will keep this quick.",
+     "fr": "Bonjour à tous. Je vais faire court."
+    },
+    {
+     "en": "I have two points.",
+     "fr": "J'ai deux points."
+    },
+    {
+     "en": "First, the pump on deck is down.",
+     "fr": "Premièrement, la pompe sur le pont est en panne."
+    },
+    {
+     "en": "Second, the area near the valve is closed.",
+     "fr": "Deuxièmement, la zone près de la vanne est fermée."
+    },
+    {
+     "en": "You have to use the other stairs.",
+     "fr": "Vous devez utiliser l'autre escalier."
+    },
+    {
+     "en": "Are there any questions?",
+     "fr": "Est-ce qu'il y a des questions ?"
+    }
+   ],
+   "listening": {
+    "rec": "briefing",
+    "focus": "Fourth time with this recording. Today, listen to the shape: the start, the points, the end.",
+    "q": [
+     {
+      "q": "After the first news, how many more quick points are there?",
+      "a": "Two.",
+      "x": [
+       "One.",
+       "Four."
+      ],
+      "fr": "Après la première information, combien de points rapides y a-t-il encore ?"
+     },
+     {
+      "q": "The canteen has a new...",
+      "a": "cashless payment system.",
+      "x": [
+       "menu.",
+       "car park."
+      ],
+      "fr": "La cantine a un nouveau..."
+     },
+     {
+      "q": "The money on the company ID card comes off...",
+      "a": "the salary at the end of each month.",
+      "x": [
+       "a bank card every day.",
+       "nothing: it is free."
+      ],
+      "fr": "L'argent de la carte d'entreprise est retiré..."
+     }
+    ],
+    "echo": [
+     {
+      "ref": "Paragraph 1, sentence 2",
+      "t": "I know you're all busy so I'll keep this briefing quick."
+     },
+     {
+      "ref": "Paragraph 2, sentence 1",
+      "t": "I have two more quick points."
+     },
+     {
+      "ref": "Last paragraph, last sentence",
+      "t": "Are there any questions?"
+     }
+    ]
+   },
+   "shadow": {
+    "rec": "briefing",
+    "ref": "Paragraph 1, sentences 1 to 3, then the last paragraph",
+    "from": "Hi, everyone."
+   },
+   "dictation": [
+    "I have two points.",
+    "The area near the valve is closed.",
+    "Are there any questions?"
+   ],
+   "pairs": [
+    {
+     "a": "brief",
+     "b": "briefing",
+     "t": "→",
+     "x": [
+      "bridge",
+      "breathing"
+     ],
+     "fr": "brief (court) → briefing (une réunion courte)"
+    },
+    {
+     "a": "quick",
+     "b": "fast",
+     "t": "=",
+     "x": [
+      "slow",
+      "late"
+     ],
+     "fr": "quick = fast : rapide"
+    },
+    {
+     "a": "inform",
+     "b": "information",
+     "t": "→",
+     "x": [
+      "inflation",
+      "uniform"
+     ],
+     "fr": "inform (informer) → information (pas de s en anglais)"
+    },
+    {
+     "a": "replace",
+     "b": "replacement",
+     "t": "→",
+     "x": [
+      "replay",
+      "repeat"
+     ],
+     "fr": "replace (remplacer) → replacement (le remplaçant)"
+    },
+    {
+     "a": "handover",
+     "b": "shift change",
+     "t": "=",
+     "x": [
+      "hand tool",
+      "day off"
+     ],
+     "fr": "handover = shift change : la passation entre deux postes"
+    }
+   ],
+   "mistakes": [
+    {
+     "m": "m4",
+     "q": "The pump on deck? ___ is still down.",
+     "a": "It",
+     "x": [
+      "He",
+      "She"
+     ]
+    },
+    {
+     "m": "m5",
+     "q": "I have ___ point about safety. ___ point is important.",
+     "a": "a / The",
+     "x": [
+      "the / A",
+      "a / A"
+     ]
+    },
+    {
+     "m": "m3",
+     "q": "The night shift worked ___ .",
+     "a": "well",
+     "x": [
+      "good",
+      "nice"
+     ]
+    },
+    {
+     "m": "m7",
+     "q": "After ten weeks offshore, I ___ nostalgic for home.",
+     "a": "feel",
+     "x": [
+      "have",
+      "am feel"
+     ]
+    }
+   ],
+   "speaking": {
+    "prompt": "Record 1 minute. Give a handover to the next shift: hello, two points, one rule, questions.",
+    "fr": "Enregistre 1 minute. Fais une passation au poste suivant : bonjour, deux points, une règle, les questions.",
+    "model": "Hi, everyone. I will keep this quick. I have two points. First, the pump on deck is down. Second, the area near the valve is closed. You have to use the other stairs. Are there any questions?",
+    "checks": [
+     "I started with: Hi, everyone. I will keep this quick.",
+     "I gave two points with First and Second.",
+     "I finished with: Are there any questions?"
+    ]
+   },
+   "hw": "Homework: go back to Step 7 and give the handover again, a little faster. 1 minute.",
+   "hwFr": "Pour la maison : reviens à l'étape 7 et refais la passation, un peu plus vite. 1 minute."
+  },
+  {
+   "n": 12,
+   "title": "First day offshore: the full check",
+   "theme": "Full check",
+   "why": "This is the last day of version 2. It mixes the six themes and all seven of your recorded mistakes. Stephen can then see what is automatic and what needs new days before 10 February 2027. Send him this day's answers with the email button.",
+   "phrases": [
+    {
+     "en": "Hello, I am Gwénolé. I am new on this platform.",
+     "fr": "Bonjour, je suis Gwénolé. Je suis nouveau sur cette plateforme."
+    },
+    {
+     "en": "Do I need a permit to work for this job?",
+     "fr": "J'ai besoin d'un permis de travail pour ce travail ?"
+    },
+    {
+     "en": "Can I read that back to you?",
+     "fr": "Je peux te le relire pour vérifier ?"
+    },
+    {
+     "en": "The pump is down. It does not start.",
+     "fr": "La pompe est en panne. Elle ne démarre pas."
+    },
+    {
+     "en": "At six in the morning, I saw a leak on deck.",
+     "fr": "À six heures du matin, j'ai vu une fuite sur le pont."
+    },
+    {
+     "en": "Did you get my message?",
+     "fr": "Tu as eu mon message ?"
+    }
+   ],
+   "listening": {
+    "rec": "meeting",
+    "focus": "Second time with this recording. Today, listen to lines 8 to 16: checking and confirming.",
+    "q": [
+     {
+      "q": "Did Lucy get the agenda?",
+      "a": "Yes, she did.",
+      "x": [
+       "No, she did not.",
+       "She does not know."
+      ],
+      "fr": "Lucy a-t-elle reçu l'ordre du jour ?"
+     },
+     {
+      "q": "Who tells everyone about the new time?",
+      "a": "Anna, by email.",
+      "x": [
+       "Lucy, by phone.",
+       "Sven."
+      ],
+      "fr": "Qui prévient tout le monde de la nouvelle heure ?"
+     },
+     {
+      "q": "Is Lucy's report ready?",
+      "a": "Yes, it is ready.",
+      "x": [
+       "No, not yet.",
+       "She has no report."
+      ],
+      "fr": "Le rapport de Lucy est-il prêt ?"
+     }
+    ],
+    "echo": [
+     {
+      "ref": "Line 8, second question",
+      "t": "Did you get the agenda I sent out?"
+     },
+     {
+      "ref": "Line 9, first sentence",
+      "t": "Yes, I did."
+     },
+     {
+      "ref": "Line 11, second sentence",
+      "t": "I'll see him later."
+     }
+    ]
+   },
+   "shadow": {
+    "rec": "meeting",
+    "ref": "Lines 8 to 11",
+    "from": "Do you need help"
+   },
+   "dictation": [
+    "Do I need a permit to work?",
+    "The pump is down.",
+    "I saw a leak on deck."
+   ],
+   "pairs": [
+    {
+     "a": "safe",
+     "b": "safety",
+     "t": "→",
+     "x": [
+      "salary",
+      "sofa"
+     ],
+     "fr": "safe (sûr) → safety (la sécurité)"
+    },
+    {
+     "a": "down",
+     "b": "not working",
+     "t": "=",
+     "x": [
+      "not safe",
+      "not here"
+     ],
+     "fr": "down = not working : en panne"
+    },
+    {
+     "a": "permit",
+     "b": "permission",
+     "t": "→",
+     "x": [
+      "payment",
+      "position"
+     ],
+     "fr": "permit (un permis) → permission (la permission)"
+    },
+    {
+     "a": "repeat",
+     "b": "say again",
+     "t": "=",
+     "x": [
+      "say hello",
+      "say no"
+     ],
+     "fr": "repeat = say again : répéter"
+    },
+    {
+     "a": "warn",
+     "b": "warning",
+     "t": "→",
+     "x": [
+      "wearing",
+      "walking"
+     ],
+     "fr": "warn (avertir) → warning (un avertissement)"
+    }
+   ],
+   "mistakes": [
+    {
+     "m": "m1",
+     "q": "My shift starts at six ___ the morning.",
+     "a": "in",
+     "x": [
+      "at",
+      "on"
+     ]
+    },
+    {
+     "m": "m2",
+     "q": "My first week offshore? ___",
+     "a": "I really enjoyed it.",
+     "x": [
+      "I have much enjoy it.",
+      "I much enjoyed."
+     ]
+    },
+    {
+     "m": "m3",
+     "q": "The crew works ___ together.",
+     "a": "well",
+     "x": [
+      "good",
+      "nice"
+     ]
+    },
+    {
+     "m": "m4",
+     "q": "The generator? ___ is off.",
+     "a": "It",
+     "x": [
+      "He",
+      "She"
+     ]
+    },
+    {
+     "m": "m5",
+     "q": "There is ___ toolbox talk every day. Today, ___ toolbox talk is at six.",
+     "a": "a / the",
+     "x": [
+      "the / a",
+      "a / a"
+     ]
+    },
+    {
+     "m": "m6",
+     "q": "Your crew mate talks about his weekend. Ask him:",
+     "a": "Who did you go with?",
+     "x": [
+      "With who did you went?",
+      "Who you went with?"
+     ]
+    },
+    {
+     "m": "m7",
+     "q": "I look at my photos of Lyon and I ___ nostalgic.",
+     "a": "feel",
+     "x": [
+      "have",
+      "do"
+     ]
+    }
+   ],
+   "speaking": {
+    "prompt": "Record 2 minutes. Your first day offshore: 1) introduce yourself, 2) ask one question about a rule, 3) report one fault, 4) ask a crew mate about his days off.",
+    "fr": "Enregistre 2 minutes. Ton premier jour offshore : 1) présente-toi, 2) pose une question sur une règle, 3) signale une panne, 4) demande à un collègue ce qu'il a fait pendant ses jours de repos.",
+    "model": "Hello, I am Gwénolé. I am new on this platform. Do I need a permit to work for this job? The pump on deck is down. It does not start. Can you tell the supervisor, please? And you, what did you do on your days off? Who did you go with?",
+    "checks": [
+     "I introduced myself in the present simple.",
+     "I asked one question about a rule.",
+     "I reported one fault with it.",
+     "I asked one question with did."
+    ]
+   },
+   "hw": "Homework: press the email button below and send this day to Stephen. 2 minutes.",
+   "hwFr": "Pour la maison : appuie sur le bouton e-mail ci-dessous et envoie ce jour à Stephen. 2 minutes."
+  }
+ ],
+ "version": {
+  "number": "2",
+  "date": "4 Dec 2026",
+  "changes": [
+   "4 Dec 2026, version 2: your cahier of 2 December (Tell Your Story: The Weekend, The Series) becomes a daily practice page with 12 days of about 20 minutes.",
+   "New in version 2: three more real recordings (A morning briefing, Changing a meeting time, Leaving a message). The series chat from your cahier stays.",
+   "New in version 2: offshore themes from your goal (safety rules and warnings, instructions and permissions, reporting a fault, talking with the crew).",
+   "New in version 2: a My mistakes drill built from your 7 recorded mistakes, and a page that adapts to your ratings and your errors.",
+   "2 Dec 2026, version 1: the cahier Tell Your Story: The Weekend, The Series (the Lyon story and the series recording)."
+  ],
+  "cahier": "https://gwenole-tell-the-story.netlify.app/",
+  "toLink": [
+   "Direct audio files (mp3) for the four recordings: not in the source. The page opens each British Council page in a new tab.",
+   "Time ranges for the lines: not in the source. The page uses line numbers, with no time codes.",
+   "The length of each recording: not in the source, so the page does not give it."
+  ],
+  "toCheck": [
+   "PPE, hard hat, safety boots, safety glasses, gloves, ear protection",
+   "muster point, alarm, drill",
+   "permit to work, toolbox talk, handover, shift, days off",
+   "deck, handrail, the phone rule on deck, the other stairs",
+   "pump, valve, generator, leak, fault, it is down, shut down",
+   "supervisor, crew mate, Nobody was hurt"
+  ]
+ },
+ "footer": "Fluency Blocks · Stephen J. Blackman · Personal practice page for Gwénolé. The real recordings are from British Council LearnEnglish and open on their site. The Listen and Play buttons use a synthetic voice from your device. Your answers stay only on this device. Nothing is sent anywhere."
 };
 /* =====================================================================================
    END OF DATA BLOCK · the code below reads DATA and needs no change for new days
