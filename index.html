@@ -139,6 +139,7 @@ th{font-family:var(--display);text-transform:uppercase;letter-spacing:.06em;font
 footer{border-top:1px solid var(--line);padding:16px 0 28px;font-size:.84rem;color:var(--steel)}
 @media (max-width:520px){html{font-size:16px}.bar{position:static}.tab{padding:8px 8px;font-size:.8rem}.top h1{font-size:1.6rem}.dict{grid-template-columns:1fr 1fr}.dict input{grid-column:1/-1;grid-row:2}.plist li{align-items:flex-start}.speed{margin-left:0}.daylist li{grid-template-columns:1fr}}
 @media print{.bar,.skip,.tools,.rate,.listen,.speed,.noprint,#out,.dict .btn,.xrow .btn{display:none!important}.rec a.btn::after{content:" · " attr(href);font-weight:400;word-break:break-all}body{background:#fff;font-size:11pt}.top{background:#fff;color:#000}.top h1,.brand,.goal h2,.tag b{color:#000}.tag{border-color:#000}.top summary{color:#000}.stripe{display:none}.step,.end,.card,.why{break-inside:avoid;border:1px solid #777}main{padding-top:8px}a{color:#000}details.fr,details.model{border:1px solid #999}}
+.why{margin:6px 0 0;font-size:.92rem;line-height:1.35;color:var(--steel)}
 </style>
 </head>
 <body id="artifacts-component-root-html">
@@ -829,7 +830,11 @@ var DATA ={
      "x": [
       "start",
       "starting"
-     ]
+     ],
+     "why": {
+      "en": "He, she, it: the verb takes -s. It starts, it begins, it ends.",
+      "fr": "He, she, it : le verbe prend un -s. It starts, it begins, it ends."
+     }
     }
    ],
    "speaking": {
@@ -1221,7 +1226,11 @@ var DATA ={
      "x": [
       "a updated invite",
       "a update invite"
-     ]
+     ],
+     "why": {
+      "en": "A vowel sound takes an, not a: an updated invite, an email, an hour.",
+      "fr": "Devant un son de voyelle : an, pas a. An updated invite, an email, an hour."
+     }
     }
    ],
    "speaking": {
@@ -1612,7 +1621,11 @@ var DATA ={
      "x": [
       "Every one",
       "Everyones"
-     ]
+     ],
+     "why": {
+      "en": "Everyone and football are one word, not two.",
+      "fr": "Everyone et football s écrivent en un seul mot."
+     }
     },
     {
      "m": "m11",
@@ -1621,7 +1634,11 @@ var DATA ={
      "x": [
       "fly",
       "flying"
-     ]
+     ],
+     "why": {
+      "en": "A flight is the plane journey; fly is the verb. My flight is at six.",
+      "fr": "A flight, c est le vol ; fly est le verbe. My flight is at six."
+     }
     },
     {
      "m": "m12",
@@ -1630,7 +1647,11 @@ var DATA ={
      "x": [
       "check",
       "will check"
-     ]
+     ],
+     "why": {
+      "en": "Yesterday means past simple: checked. Every day means present: check. Tomorrow means will check.",
+      "fr": "Yesterday = passé simple (checked). Every day = présent (check). Tomorrow = will check."
+     }
     }
    ],
    "speaking": {
@@ -2880,7 +2901,7 @@ var DATA ={
     QMAP = {}; TMAP = {};
     day.listening.q.forEach(function (q, i) { QMAP["L" + i] = { grp: "listening", q: q.q, a: q.a, opts: shuffle([q.a].concat(q.x), day.n * 100 + i), fr: q.fr }; });
     day.pairs.forEach(function (p, i) { QMAP["P" + i] = { grp: "pairs", q: p.a + " " + p.t + " ?", hint: p.t === "=" ? "Same meaning" : "Same word family", a: p.b, opts: shuffle([p.b].concat(p.x), day.n * 100 + 20 + i), fr: p.fr, say: p.a.replace(/\(.*?\)/g, "") + ". " + p.b + "." }; });
-    day.mistakes.forEach(function (it, i) { var mk = mistakeById(it.m); QMAP["M" + i] = { grp: "mistakes", q: it.q, a: it.a, opts: shuffle([it.a].concat(it.x), day.n * 100 + 40 + i), fr: mk ? mk.fr : "", m: it.m, full: fill(it.q, it.a) }; });
+    day.mistakes.forEach(function (it, i) { var mk = mistakeById(it.m); QMAP["M" + i] = { grp: "mistakes", q: it.q, a: it.a, opts: shuffle([it.a].concat(it.x), day.n * 100 + 40 + i), fr: mk ? mk.fr : "", why: it.why || null, m: it.m, full: fill(it.q, it.a) }; });
     (extra || []).forEach(function (id) { var mk = mistakeById(id); if (mk) { TMAP[id] = { m: id, q: mk.fix.q, accept: mk.fix.accept.map(norm), show: mk.fix.accept[0], fr: mk.fr }; } });
   }
   function markMistake(id, ok) { var m = S.mk[id]; if (!m) { return; } if (ok) { m.ok++; m.streak++; } else { m.ko++; m.streak = 0; } }
@@ -2903,6 +2924,7 @@ var DATA ={
     if (st && st.done) { h += '<p class="fb ok" role="status" tabindex="-1">' + (st.first ? "Correct." : "Correct now.") + (q.full ? " Say it aloud: " + esc(q.full) : "") + "</p>"; if (q.say) { h += '<p><button type="button" class="listen" data-say="' + esc(q.say) + '">Listen <span class="sr">(synthetic voice)</span></button></p>'; } }
     else if (st) { h += '<p class="fb no" role="status" tabindex="-1">Not yet. Try again.</p>'; }
     else { h += '<p class="fb" role="status"></p>'; }
+    if (q.why) { h += '<p class="why"><strong>Why:</strong> ' + esc(q.why.en) + '</p><p class="why" lang="fr">' + esc(q.why.fr) + '</p>'; }
     if (q.fr) { h += '<details class="fr"><summary>Aide en français</summary><p lang="fr">' + esc(q.fr) + "</p></details>"; }
     return h + "</fieldset>";
   }
